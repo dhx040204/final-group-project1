@@ -1,0 +1,13 @@
+﻿scheme,seed,accuracy_difference_percentage_points
+uniform,42,0.0
+uniform,43,0.0
+uniform,44,0.0
+shallow,42,-0.2293577981651418
+shallow,43,-0.6880733944954143
+shallow,44,0.0
+middle,42,-0.34403669724770714
+middle,43,-0.2293577981651418
+middle,44,-0.34403669724770714
+deep,42,0.2293577981651307
+deep,43,0.34403669724770714
+deep,44,0.0

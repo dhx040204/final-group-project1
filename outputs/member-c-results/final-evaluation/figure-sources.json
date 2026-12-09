@@ -1,0 +1,19 @@
+{
+  "data": "summary.csv",
+  "sha256": "91bdfb1cd01157f61fdee66deee0d31eaddae4ace6632fe45cbb31c6f3f1d958",
+  "caption": "Final evaluation on 872 official SST-2 validation examples. Mean and sample SD across seeds 42/43/44 (ddof=1). All 12 internally selected checkpoints evaluated. Baseline and new-scheme training GPUs differ.",
+  "prediction_sources": [
+    "outputs\\member-c-results\\final-evaluation\\uniform-seed42-predictions.json",
+    "outputs\\member-c-results\\final-evaluation\\uniform-seed43-predictions.json",
+    "outputs\\member-c-results\\final-evaluation\\uniform-seed44-predictions.json",
+    "outputs\\member-c-results\\final-evaluation\\shallow-seed42-predictions.json",
+    "outputs\\member-c-results\\final-evaluation\\shallow-seed43-predictions.json",
+    "outputs\\member-c-results\\final-evaluation\\shallow-seed44-predictions.json",
+    "outputs\\member-c-results\\final-evaluation\\middle-seed42-predictions.json",
+    "outputs\\member-c-results\\final-evaluation\\middle-seed43-predictions.json",
+    "outputs\\member-c-results\\final-evaluation\\middle-seed44-predictions.json",
+    "outputs\\member-c-results\\final-evaluation\\deep-seed42-predictions.json",
+    "outputs\\member-c-results\\final-evaluation\\deep-seed43-predictions.json",
+    "outputs\\member-c-results\\final-evaluation\\deep-seed44-predictions.json"
+  ]
+}

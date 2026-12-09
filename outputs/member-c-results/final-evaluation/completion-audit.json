@@ -1,0 +1,7 @@
+{
+  "status": "pass",
+  "checkpoints": 12,
+  "predictions": 10464,
+  "metrics_recomputed": true,
+  "settings_changes_after_evaluation": []
+}

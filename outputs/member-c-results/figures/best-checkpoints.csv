@@ -1,0 +1,13 @@
+﻿scheme,seed,accuracy_percent,macro_f1,source
+uniform,42,91.90794357832219,0.9180245748838638,outputs/baseline-full-seed42/results.json
+uniform,43,92.04157386785448,0.9193253396150314,outputs/baseline-full-seed43/results.json
+uniform,44,91.93763919821826,0.9182916797825571,outputs/baseline-full-seed44/results.json
+shallow,42,92.05642167780252,0.9194331533806415,outputs/rank-shallow-seed42/results.json
+shallow,43,92.23459539717892,0.9212005463605963,outputs/rank-shallow-seed43/results.json
+shallow,44,92.05642167780252,0.9195010610652554,outputs/rank-shallow-seed44/results.json
+middle,42,92.11581291759465,0.9200751028554358,outputs/rank-middle-seed42/results.json
+middle,43,92.10096510764663,0.919938568220897,outputs/rank-middle-seed43/results.json
+middle,44,91.75946547884188,0.9164093466780804,outputs/rank-middle-seed44/results.json
+deep,42,91.67037861915367,0.9155237769087301,outputs/rank-deep-seed42/results.json
+deep,43,92.279138827023,0.9217225526485233,outputs/rank-deep-seed43/results.json
+deep,44,91.83370452858203,0.9172640200325489,outputs/rank-deep-seed44/results.json

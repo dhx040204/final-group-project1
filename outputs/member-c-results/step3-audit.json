@@ -1,0 +1,226 @@
+{
+  "status": "pass",
+  "runs": 12,
+  "epoch_prediction_files": 36,
+  "split": "internal validation only",
+  "sample_count": 6735,
+  "std_definition": "sample standard deviation, ddof=1",
+  "checks": [
+    {
+      "source": "outputs\\baseline-full-seed42\\epoch-1-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9012620638455828,
+      "macro_f1": 0.8992230650773367
+    },
+    {
+      "source": "outputs\\baseline-full-seed42\\epoch-2-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9152190051967335,
+      "macro_f1": 0.9143817855237661
+    },
+    {
+      "source": "outputs\\baseline-full-seed42\\epoch-3-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9190794357832219,
+      "macro_f1": 0.9180245748838638
+    },
+    {
+      "source": "outputs\\baseline-full-seed43\\epoch-1-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9088344469190794,
+      "macro_f1": 0.907565886707105
+    },
+    {
+      "source": "outputs\\baseline-full-seed43\\epoch-2-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9175946547884187,
+      "macro_f1": 0.9166579878199159
+    },
+    {
+      "source": "outputs\\baseline-full-seed43\\epoch-3-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9204157386785449,
+      "macro_f1": 0.9193253396150314
+    },
+    {
+      "source": "outputs\\baseline-full-seed44\\epoch-1-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9018559762435041,
+      "macro_f1": 0.9004227737799151
+    },
+    {
+      "source": "outputs\\baseline-full-seed44\\epoch-2-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.917743132887899,
+      "macro_f1": 0.9168265999375484
+    },
+    {
+      "source": "outputs\\baseline-full-seed44\\epoch-3-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9193763919821827,
+      "macro_f1": 0.9182916797825571
+    },
+    {
+      "source": "outputs\\rank-shallow-seed42\\epoch-1-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.8982925018559762,
+      "macro_f1": 0.895924060946713
+    },
+    {
+      "source": "outputs\\rank-shallow-seed42\\epoch-2-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9172976985894581,
+      "macro_f1": 0.9164957971268541
+    },
+    {
+      "source": "outputs\\rank-shallow-seed42\\epoch-3-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9205642167780252,
+      "macro_f1": 0.9194331533806415
+    },
+    {
+      "source": "outputs\\rank-shallow-seed43\\epoch-1-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9046770601336303,
+      "macro_f1": 0.9030707934463484
+    },
+    {
+      "source": "outputs\\rank-shallow-seed43\\epoch-2-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9190794357832219,
+      "macro_f1": 0.9178376161993109
+    },
+    {
+      "source": "outputs\\rank-shallow-seed43\\epoch-3-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9223459539717892,
+      "macro_f1": 0.9212005463605963
+    },
+    {
+      "source": "outputs\\rank-shallow-seed44\\epoch-1-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.8979955456570156,
+      "macro_f1": 0.8956677802559199
+    },
+    {
+      "source": "outputs\\rank-shallow-seed44\\epoch-2-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.916406829992576,
+      "macro_f1": 0.9155913226533798
+    },
+    {
+      "source": "outputs\\rank-shallow-seed44\\epoch-3-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9205642167780252,
+      "macro_f1": 0.9195010610652554
+    },
+    {
+      "source": "outputs\\rank-middle-seed42\\epoch-1-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.8962138084632517,
+      "macro_f1": 0.8936284004656814
+    },
+    {
+      "source": "outputs\\rank-middle-seed42\\epoch-2-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9178916109873794,
+      "macro_f1": 0.9170709169680475
+    },
+    {
+      "source": "outputs\\rank-middle-seed42\\epoch-3-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9211581291759465,
+      "macro_f1": 0.9200751028554358
+    },
+    {
+      "source": "outputs\\rank-middle-seed43\\epoch-1-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9034892353377877,
+      "macro_f1": 0.9020549937354574
+    },
+    {
+      "source": "outputs\\rank-middle-seed43\\epoch-2-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9180400890868596,
+      "macro_f1": 0.9167606296039228
+    },
+    {
+      "source": "outputs\\rank-middle-seed43\\epoch-3-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9210096510764663,
+      "macro_f1": 0.919938568220897
+    },
+    {
+      "source": "outputs\\rank-middle-seed44\\epoch-1-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9017074981440237,
+      "macro_f1": 0.8997674488452205
+    },
+    {
+      "source": "outputs\\rank-middle-seed44\\epoch-2-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9171492204899777,
+      "macro_f1": 0.9161506024096386
+    },
+    {
+      "source": "outputs\\rank-middle-seed44\\epoch-3-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9175946547884187,
+      "macro_f1": 0.9164093466780804
+    },
+    {
+      "source": "outputs\\rank-deep-seed42\\epoch-1-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9003711952487008,
+      "macro_f1": 0.8985515646630078
+    },
+    {
+      "source": "outputs\\rank-deep-seed42\\epoch-2-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9121009651076466,
+      "macro_f1": 0.9112037496144929
+    },
+    {
+      "source": "outputs\\rank-deep-seed42\\epoch-3-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9167037861915367,
+      "macro_f1": 0.9155237769087301
+    },
+    {
+      "source": "outputs\\rank-deep-seed43\\epoch-1-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9003711952487008,
+      "macro_f1": 0.8993992495566925
+    },
+    {
+      "source": "outputs\\rank-deep-seed43\\epoch-2-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9149220489977729,
+      "macro_f1": 0.9134850535459829
+    },
+    {
+      "source": "outputs\\rank-deep-seed43\\epoch-3-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9227913882702301,
+      "macro_f1": 0.9217225526485233
+    },
+    {
+      "source": "outputs\\rank-deep-seed44\\epoch-1-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.8987379361544172,
+      "macro_f1": 0.8966690284643108
+    },
+    {
+      "source": "outputs\\rank-deep-seed44\\epoch-2-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9146250927988122,
+      "macro_f1": 0.9137820081894319
+    },
+    {
+      "source": "outputs\\rank-deep-seed44\\epoch-3-validation-predictions.json",
+      "status": "pass",
+      "accuracy": 0.9183370452858204,
+      "macro_f1": 0.9172640200325489
+    }
+  ]
+}

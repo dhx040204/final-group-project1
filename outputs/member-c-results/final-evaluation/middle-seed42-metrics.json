@@ -1,0 +1,13 @@
+{
+  "scheme": "middle",
+  "seed": 42,
+  "best_epoch": 3,
+  "loss": 0.29287460439629137,
+  "accuracy": 0.9105504587155964,
+  "macro_f1": 0.910493485984998,
+  "count": 872,
+  "accuracy_percent": 91.05504587155964,
+  "inference_and_prediction_save_seconds": 1.2636802999768406,
+  "checkpoint": "outputs/rank-middle-seed42/epoch-3/adapter",
+  "predictions": "outputs\\member-c-results\\final-evaluation\\middle-seed42-predictions.json"
+}

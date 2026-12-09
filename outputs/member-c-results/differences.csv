@@ -1,0 +1,13 @@
+﻿scheme,seed,accuracy_difference_percentage_points,scheme_source,baseline_source
+uniform,42,0.0,outputs\baseline-full-seed42\results.json,outputs\baseline-full-seed42\results.json
+uniform,43,0.0,outputs\baseline-full-seed43\results.json,outputs\baseline-full-seed43\results.json
+uniform,44,0.0,outputs\baseline-full-seed44\results.json,outputs\baseline-full-seed44\results.json
+shallow,42,0.14847809948033142,outputs\rank-shallow-seed42\results.json,outputs\baseline-full-seed42\results.json
+shallow,43,0.19302152932443306,outputs\rank-shallow-seed43\results.json,outputs\baseline-full-seed43\results.json
+shallow,44,0.11878247958425625,outputs\rank-shallow-seed44\results.json,outputs\baseline-full-seed44\results.json
+middle,42,0.20786933927245954,outputs\rank-middle-seed42\results.json,outputs\baseline-full-seed42\results.json
+middle,43,0.05939123979213923,outputs\rank-middle-seed43\results.json,outputs\baseline-full-seed43\results.json
+middle,44,-0.17817371937639548,outputs\rank-middle-seed44\results.json,outputs\baseline-full-seed44\results.json
+deep,42,-0.2375649591685236,outputs\rank-deep-seed42\results.json,outputs\baseline-full-seed42\results.json
+deep,43,0.2375649591685236,outputs\rank-deep-seed43\results.json,outputs\baseline-full-seed43\results.json
+deep,44,-0.10393466963622977,outputs\rank-deep-seed44\results.json,outputs\baseline-full-seed44\results.json

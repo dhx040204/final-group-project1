@@ -1,0 +1,1433 @@
+{
+  "schema_version": 1,
+  "status": "frozen",
+  "created_at": "2026-12-03T16:42:12.229200+08:00",
+  "team_confirmation": {
+    "B": {
+      "status": "pending",
+      "reviewer": null,
+      "confirmed_at": null
+    },
+    "D": {
+      "status": "pending",
+      "reviewer": null,
+      "confirmed_at": null
+    },
+    "E": {
+      "status": "pending",
+      "reviewer": null,
+      "confirmed_at": null
+    }
+  },
+  "model_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "shared_settings": {
+    "train_batch_size": 8,
+    "eval_batch_size": 8,
+    "epochs": 3,
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "scheduler": "linear",
+    "warmup_steps": 1363,
+    "max_length": 128,
+    "precision": "bfloat16",
+    "checkpoint_selection": "highest_internal_validation_accuracy_then_lowest_validation_loss_then_earliest_epoch",
+    "total_optimizer_steps": 22704,
+    "target_modules": [
+      "attn.c_attn",
+      "attn.c_proj",
+      "mlp.c_fc",
+      "mlp.c_proj"
+    ],
+    "train_classifier": true,
+    "lora_dropout": 0.05,
+    "gradient_accumulation_steps": 1
+  },
+  "parameter_budget": {
+    "lora": 589824,
+    "classifier": 1536,
+    "total": 591360
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "schemes": [
+    "uniform",
+    "shallow",
+    "middle",
+    "deep"
+  ],
+  "evaluation_plan": {
+    "split": "final_eval",
+    "sample_count": 872,
+    "checkpoints": 12,
+    "metrics": [
+      "accuracy",
+      "macro_f1",
+      "loss"
+    ],
+    "selection": "use the already selected internal-validation checkpoint for every predeclared seed",
+    "predictions_and_labels": "save for each checkpoint",
+    "status": "not_started",
+    "gate": "authorized by user confirmation in this chat"
+  },
+  "hardware_caveat": "A baseline: RTX 5060 Laptop; C new schemes: RTX 5080 Laptop. Locked software; hardware differs. Do not infer allocation speed gains from cross-device timings.",
+  "assets": [
+    {
+      "path": "outputs/model-gpt2/config.json",
+      "bytes": 665,
+      "sha256": "0daed7749b4f02b8f76240d5444551d7b08712dab4d0adb8239c56ba823bb7b4"
+    },
+    {
+      "path": "outputs/model-gpt2/model.safetensors",
+      "bytes": 548105171,
+      "sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707"
+    },
+    {
+      "path": "outputs/model-gpt2/tokenizer.json",
+      "bytes": 1355256,
+      "sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6"
+    },
+    {
+      "path": "outputs/model-gpt2/tokenizer_config.json",
+      "bytes": 26,
+      "sha256": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f"
+    },
+    {
+      "path": "outputs/model-gpt2/vocab.json",
+      "bytes": 1042301,
+      "sha256": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783"
+    },
+    {
+      "path": "outputs/model-gpt2/merges.txt",
+      "bytes": 456318,
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+    },
+    {
+      "path": "outputs/sst2-fixed/train/cache-0f718d605de25d8e.arrow",
+      "bytes": 4738192,
+      "sha256": "8b9659e36d1c31aa089824be1ae56bd0a3ae69b6b37ab2376610bd3b6ba204f3"
+    },
+    {
+      "path": "outputs/sst2-fixed/train/cache-5b2aaaf46a1a4259.arrow",
+      "bytes": 4738192,
+      "sha256": "410d44b0797dbcc3763faed80384909e47cdbd473aa9f7a1d61bc9a468a37b2f"
+    },
+    {
+      "path": "outputs/sst2-fixed/train/cache-61b8795527eefd6b.arrow",
+      "bytes": 4738192,
+      "sha256": "3adf4ecbe70773f304336be1b52fb120c539d3249842c92a1d931f3fcb9d42ce"
+    },
+    {
+      "path": "outputs/sst2-fixed/train/cache-6304faefb93f8423.arrow",
+      "bytes": 4738192,
+      "sha256": "83fcf5069c89f8c39583d0c767b9cf4d133e030ede0f48db56c088173f966ff4"
+    },
+    {
+      "path": "outputs/sst2-fixed/train/cache-653a9c6a8f94779a.arrow",
+      "bytes": 4738192,
+      "sha256": "f14ee3b1c3dc5d70be6d8d21a1bfff6e8ec42edb818ce0b0b2089e4aadcb1377"
+    },
+    {
+      "path": "outputs/sst2-fixed/train/cache-686db93e095484ad.arrow",
+      "bytes": 4738192,
+      "sha256": "1284a86bd5575c9f3906d599dfb0ac413ffa5155d35b4524aff60e3766eb2caa"
+    },
+    {
+      "path": "outputs/sst2-fixed/train/cache-69ddff1dd21975d0.arrow",
+      "bytes": 4738192,
+      "sha256": "ba27e7d56c8e931cddcd7ae80a9d1e405d1dfc81fa39c6fcd6f2e078334e4e05"
+    },
+    {
+      "path": "outputs/sst2-fixed/train/cache-b8c1eae9e0b647fb.arrow",
+      "bytes": 4738192,
+      "sha256": "f5e59e71f75ed9c32cf76ea66705e7172d54a6d023ce648b24990e4851c1a61d"
+    },
+    {
+      "path": "outputs/sst2-fixed/train/cache-f384a70fe38849cb.arrow",
+      "bytes": 4738192,
+      "sha256": "fbc0415474d23fa46bcd8d34934339c23125e8dc7990a2cbf56cb91c4507e34a"
+    },
+    {
+      "path": "outputs/sst2-fixed/train/data-00000-of-00001.arrow",
+      "bytes": 4230328,
+      "sha256": "76fa1276dda03d7efe1d78e9d2e367cb6fb9e6c0023d975d2c37380294ae369b"
+    },
+    {
+      "path": "outputs/sst2-fixed/train/dataset_info.json",
+      "bytes": 1023,
+      "sha256": "c3e0da454f91168d2ebbe156614eff464afa80081d02528662c91566081bba2c"
+    },
+    {
+      "path": "outputs/sst2-fixed/train/state.json",
+      "bytes": 250,
+      "sha256": "28423821c1f79fe85cf18fd40435cbbac6c590219bbbb4e7ca586cfbac3cc5d5"
+    },
+    {
+      "path": "outputs/sst2-fixed/validation/cache-00bb180147fbeea4.arrow",
+      "bytes": 524720,
+      "sha256": "e516742c2e6a4278244c598b32b2df82eed9695966d2db631653aef625c75257"
+    },
+    {
+      "path": "outputs/sst2-fixed/validation/cache-00ec67549f506d52.arrow",
+      "bytes": 524720,
+      "sha256": "51e2c35be678cba35e118da145080ad0ec1a216899dd84ae39bcf7dc74748d69"
+    },
+    {
+      "path": "outputs/sst2-fixed/validation/cache-297b62603fd812e8.arrow",
+      "bytes": 524720,
+      "sha256": "28bd4b6d6c864054f2e33e74085b59b98edce09be7f0f69329901fb6d7ea5f69"
+    },
+    {
+      "path": "outputs/sst2-fixed/validation/cache-37c9a7ec45ca868d.arrow",
+      "bytes": 524720,
+      "sha256": "09b0950ba9c2b28a8ffcafdc13723a66a6dbe83a510d6f783944dbc96459ff53"
+    },
+    {
+      "path": "outputs/sst2-fixed/validation/cache-38f961d23fc4b507.arrow",
+      "bytes": 524720,
+      "sha256": "bf650383f208ac4e3a700cdbaf6a0225c1e8877487f32ded6c9e96dcdf267518"
+    },
+    {
+      "path": "outputs/sst2-fixed/validation/cache-6f37b602369daa65.arrow",
+      "bytes": 524720,
+      "sha256": "f5e39117f23db4c11301a0d0c34c1d6a404b09d7234863675fe8defae4512675"
+    },
+    {
+      "path": "outputs/sst2-fixed/validation/cache-80e7dcfc467f99f1.arrow",
+      "bytes": 524720,
+      "sha256": "c685aceac3325b06ecc71ae90596f2763365ad9097ba09c05496e3585fee0f1f"
+    },
+    {
+      "path": "outputs/sst2-fixed/validation/cache-81cbe3e46369d190.arrow",
+      "bytes": 524720,
+      "sha256": "182cc322b2b74680774f4e7c0a920dfe7e2ae0d6cdb6c18b922961d00f8b60be"
+    },
+    {
+      "path": "outputs/sst2-fixed/validation/cache-92bf31f0e8cda18e.arrow",
+      "bytes": 524720,
+      "sha256": "451084f4dea5c2c4d712452b01a7a39b4c628bd8b10c3b62aa38180579e49e09"
+    },
+    {
+      "path": "outputs/sst2-fixed/validation/data-00000-of-00001.arrow",
+      "bytes": 468488,
+      "sha256": "5a12a1c1946a54a2d3d98ee934064ffaf97028fa2f8e9e72604540e51cc8d4f3"
+    },
+    {
+      "path": "outputs/sst2-fixed/validation/dataset_info.json",
+      "bytes": 1023,
+      "sha256": "c3e0da454f91168d2ebbe156614eff464afa80081d02528662c91566081bba2c"
+    },
+    {
+      "path": "outputs/sst2-fixed/validation/state.json",
+      "bytes": 250,
+      "sha256": "c7ea4d847a53cb8608f1530cdd973ce662796640c748a95df1ab755b2f79ab50"
+    },
+    {
+      "path": "outputs/sst2-fixed/final_eval/data-00000-of-00001.arrow",
+      "bytes": 107008,
+      "sha256": "77c5c84bd3d2df77c59baf475022480bed3ea8f56fa12c1eab69a63e5371384e"
+    },
+    {
+      "path": "outputs/sst2-fixed/final_eval/dataset_info.json",
+      "bytes": 1023,
+      "sha256": "c3e0da454f91168d2ebbe156614eff464afa80081d02528662c91566081bba2c"
+    },
+    {
+      "path": "outputs/sst2-fixed/final_eval/state.json",
+      "bytes": 255,
+      "sha256": "45073a562088525598d55cb06fedc69b2d2f8efeb4d27cca83af6ccc4ec90393"
+    }
+  ],
+  "runs": [
+    {
+      "scheme": "uniform",
+      "seed": 42,
+      "block_ranks": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "best_epoch": 3,
+      "checkpoint_path": "outputs/baseline-full-seed42/epoch-3/adapter",
+      "checkpoint_absolute": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\baseline-full-seed42\\epoch-3\\adapter",
+      "internal_validation": {
+        "loss": 0.2609559917182239,
+        "accuracy": 0.9190794357832219,
+        "macro_f1": 0.9180245748838638,
+        "count": 6735
+      },
+      "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "configuration_and_code": [
+        {
+          "path": "outputs/baseline-full-seed42/config.json",
+          "bytes": 1320,
+          "sha256": "5b84ed82edc61af94bdf7d5447a8d05237e334701c4dabc6cbb9b704702e3034"
+        },
+        {
+          "path": "outputs/baseline-full-seed42/results.json",
+          "bytes": 1437,
+          "sha256": "937e34d7b6475b63c368e3db35a0e0e471507107a26238009033f30701e43c2d"
+        },
+        {
+          "path": "outputs/baseline-full-seed42/history.json",
+          "bytes": 804,
+          "sha256": "d1bb72a1769bc74e05fd4e95b92fc4e75d3a73620d041a5b14f21ed77a07775d"
+        },
+        {
+          "path": "outputs/baseline-full-seed42/parameter-audit.json",
+          "bytes": 10271,
+          "sha256": "34761331850c971705b543e8add686179735d124f199224764862795e1264e21"
+        },
+        {
+          "path": "outputs/baseline-full-seed42/data-model-manifest.json",
+          "bytes": 919,
+          "sha256": "a69f0847f259e1242c76d54d087df374c63e828114c0a86c82cf8253fad862da"
+        },
+        {
+          "path": "outputs/baseline-full-seed42/run_baseline_full.py",
+          "bytes": 12965,
+          "sha256": "fe134690a25f0dbd473820bd11bf18bb4d58b2d1f72fa88960e5ccac3a956860"
+        }
+      ],
+      "checkpoint_files": [
+        {
+          "path": "outputs/baseline-full-seed42/epoch-3/adapter/adapter_config.json",
+          "bytes": 1233,
+          "sha256": "ac18b414c3f128ed99f23a2eb6753397fd6939c2095ac20783665b9fc3ae1ad2"
+        },
+        {
+          "path": "outputs/baseline-full-seed42/epoch-3/adapter/adapter_model.safetensors",
+          "bytes": 2377528,
+          "sha256": "f7f13198d46fdf67ce9f51f6ff604fc640dd880f69f7c263f3a7a01d1df1e953"
+        },
+        {
+          "path": "outputs/baseline-full-seed42/epoch-3/adapter/README.md",
+          "bytes": 5248,
+          "sha256": "83b7914bd5bddd910dc09eb4046f7bc485880cf9984b48b58c5881a39d66731e"
+        },
+        {
+          "path": "outputs/baseline-full-seed42/epoch-3/adapter/tokenizer.json",
+          "bytes": 3557778,
+          "sha256": "78b08a1784e213003306481feccd4279953b894f2e8d6f90de9b35a58efad3dd"
+        },
+        {
+          "path": "outputs/baseline-full-seed42/epoch-3/adapter/tokenizer_config.json",
+          "bytes": 324,
+          "sha256": "2a95e943acadda7cffc55b9e1cf834170cadf1390d9c210fffe7899c83cf579e"
+        }
+      ]
+    },
+    {
+      "scheme": "uniform",
+      "seed": 43,
+      "block_ranks": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "best_epoch": 3,
+      "checkpoint_path": "outputs/baseline-full-seed43/epoch-3/adapter",
+      "checkpoint_absolute": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\baseline-full-seed43\\epoch-3\\adapter",
+      "internal_validation": {
+        "loss": 0.25346726203246045,
+        "accuracy": 0.9204157386785449,
+        "macro_f1": 0.9193253396150314,
+        "count": 6735
+      },
+      "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "configuration_and_code": [
+        {
+          "path": "outputs/baseline-full-seed43/config.json",
+          "bytes": 1320,
+          "sha256": "fa4a41b4de852fd5c2e65e87b479dc3e098b91459a30c86270336970843e8da4"
+        },
+        {
+          "path": "outputs/baseline-full-seed43/results.json",
+          "bytes": 1440,
+          "sha256": "2f83dfa440838fe837f8c11b6546e53a08047896e74068ff26bf82a7ee9bc184"
+        },
+        {
+          "path": "outputs/baseline-full-seed43/history.json",
+          "bytes": 806,
+          "sha256": "4a7735b5e9b9f99abb08005f901e60777394a2044549f2d306fc02b87ff6302d"
+        },
+        {
+          "path": "outputs/baseline-full-seed43/parameter-audit.json",
+          "bytes": 10271,
+          "sha256": "34761331850c971705b543e8add686179735d124f199224764862795e1264e21"
+        },
+        {
+          "path": "outputs/baseline-full-seed43/data-model-manifest.json",
+          "bytes": 919,
+          "sha256": "a69f0847f259e1242c76d54d087df374c63e828114c0a86c82cf8253fad862da"
+        },
+        {
+          "path": "outputs/baseline-full-seed43/run_baseline_full.py",
+          "bytes": 13088,
+          "sha256": "5c08c7aef34eac6d85aa900805b9817abd3f1c738450b956f81ca1bc29c81d39"
+        }
+      ],
+      "checkpoint_files": [
+        {
+          "path": "outputs/baseline-full-seed43/epoch-3/adapter/adapter_config.json",
+          "bytes": 1233,
+          "sha256": "a0528076d29fb9ff8deaeebe67c0870de5bb7d5bf204a9f343faf99159632c71"
+        },
+        {
+          "path": "outputs/baseline-full-seed43/epoch-3/adapter/adapter_model.safetensors",
+          "bytes": 2377528,
+          "sha256": "9c64e59b8d80325bf5259d0a47e64d6a49d1974f5539d474318b5fe6f180ee18"
+        },
+        {
+          "path": "outputs/baseline-full-seed43/epoch-3/adapter/README.md",
+          "bytes": 5248,
+          "sha256": "83b7914bd5bddd910dc09eb4046f7bc485880cf9984b48b58c5881a39d66731e"
+        },
+        {
+          "path": "outputs/baseline-full-seed43/epoch-3/adapter/tokenizer.json",
+          "bytes": 3557778,
+          "sha256": "78b08a1784e213003306481feccd4279953b894f2e8d6f90de9b35a58efad3dd"
+        },
+        {
+          "path": "outputs/baseline-full-seed43/epoch-3/adapter/tokenizer_config.json",
+          "bytes": 324,
+          "sha256": "2a95e943acadda7cffc55b9e1cf834170cadf1390d9c210fffe7899c83cf579e"
+        }
+      ]
+    },
+    {
+      "scheme": "uniform",
+      "seed": 44,
+      "block_ranks": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "best_epoch": 3,
+      "checkpoint_path": "outputs/baseline-full-seed44/epoch-3/adapter",
+      "checkpoint_absolute": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\baseline-full-seed44\\epoch-3\\adapter",
+      "internal_validation": {
+        "loss": 0.25458188473572646,
+        "accuracy": 0.9193763919821827,
+        "macro_f1": 0.9182916797825571,
+        "count": 6735
+      },
+      "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "configuration_and_code": [
+        {
+          "path": "outputs/baseline-full-seed44/config.json",
+          "bytes": 1320,
+          "sha256": "1ea370ada4add587d18ffefaade0c4567c22800989b82c6ef57448c4b40115dc"
+        },
+        {
+          "path": "outputs/baseline-full-seed44/results.json",
+          "bytes": 1436,
+          "sha256": "2d25a03797bdbde41f7776d3c1a3bf61d7bf509ef8f3d0eed7798cc003a0065c"
+        },
+        {
+          "path": "outputs/baseline-full-seed44/history.json",
+          "bytes": 802,
+          "sha256": "53d7267b735fbd7393251355f32fe2250c1b5d78e2c56698b6bf62ee06e377c5"
+        },
+        {
+          "path": "outputs/baseline-full-seed44/parameter-audit.json",
+          "bytes": 10271,
+          "sha256": "34761331850c971705b543e8add686179735d124f199224764862795e1264e21"
+        },
+        {
+          "path": "outputs/baseline-full-seed44/data-model-manifest.json",
+          "bytes": 919,
+          "sha256": "a69f0847f259e1242c76d54d087df374c63e828114c0a86c82cf8253fad862da"
+        },
+        {
+          "path": "outputs/baseline-full-seed44/run_baseline_full.py",
+          "bytes": 13088,
+          "sha256": "5c08c7aef34eac6d85aa900805b9817abd3f1c738450b956f81ca1bc29c81d39"
+        }
+      ],
+      "checkpoint_files": [
+        {
+          "path": "outputs/baseline-full-seed44/epoch-3/adapter/adapter_config.json",
+          "bytes": 1233,
+          "sha256": "0f87347a7fb20459acf34e00763b74323a7d6615ab8e1567db467931e1d44234"
+        },
+        {
+          "path": "outputs/baseline-full-seed44/epoch-3/adapter/adapter_model.safetensors",
+          "bytes": 2377528,
+          "sha256": "f69c9762735d3d757c5c5ccbc2e09a363e4b54f2fde8a451c795497981d0f239"
+        },
+        {
+          "path": "outputs/baseline-full-seed44/epoch-3/adapter/README.md",
+          "bytes": 5248,
+          "sha256": "83b7914bd5bddd910dc09eb4046f7bc485880cf9984b48b58c5881a39d66731e"
+        },
+        {
+          "path": "outputs/baseline-full-seed44/epoch-3/adapter/tokenizer.json",
+          "bytes": 3557778,
+          "sha256": "78b08a1784e213003306481feccd4279953b894f2e8d6f90de9b35a58efad3dd"
+        },
+        {
+          "path": "outputs/baseline-full-seed44/epoch-3/adapter/tokenizer_config.json",
+          "bytes": 324,
+          "sha256": "2a95e943acadda7cffc55b9e1cf834170cadf1390d9c210fffe7899c83cf579e"
+        }
+      ]
+    },
+    {
+      "scheme": "shallow",
+      "seed": 42,
+      "block_ranks": [
+        8,
+        8,
+        8,
+        8,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "best_epoch": 3,
+      "checkpoint_path": "outputs/rank-shallow-seed42/epoch-3/adapter",
+      "checkpoint_absolute": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-shallow-seed42\\epoch-3\\adapter",
+      "internal_validation": {
+        "loss": 0.25288291824545983,
+        "accuracy": 0.9205642167780252,
+        "macro_f1": 0.9194331533806415,
+        "count": 6735
+      },
+      "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "configuration_and_code": [
+        {
+          "path": "outputs/rank-shallow-seed42/config.json",
+          "bytes": 1725,
+          "sha256": "320a465378714fdbbac1eecb8c85eaeb78dc17283a80281b1a3eb61925d007ad"
+        },
+        {
+          "path": "outputs/rank-shallow-seed42/results.json",
+          "bytes": 1494,
+          "sha256": "5197c65fe78d17746e528a56279ceba88c53d44f2d5831c25549ee31e3d9342b"
+        },
+        {
+          "path": "outputs/rank-shallow-seed42/history.json",
+          "bytes": 841,
+          "sha256": "ef31ce940d72b8f0feade7a82e3533879e7f96f43471e949345e1a2508c69050"
+        },
+        {
+          "path": "outputs/rank-shallow-seed42/parameter-audit.json",
+          "bytes": 10411,
+          "sha256": "d85e6614d2758f56e9bad4a7149455ea35643263838dc211caebd2a8e9670bee"
+        },
+        {
+          "path": "outputs/rank-shallow-seed42/data-model-manifest.json",
+          "bytes": 953,
+          "sha256": "3546f181282e2db88c05a403fc29df35196dbfe0e725fa66c0a6f4ea83993230"
+        },
+        {
+          "path": "outputs/rank-shallow-seed42/run_rank_allocation.py",
+          "bytes": 14684,
+          "sha256": "82312a067c26a12eff08a11e6f551a78d6c017c7db35c66d16c2534551118366"
+        },
+        {
+          "path": "outputs/rank-shallow-seed42/rank_allocation.py",
+          "bytes": 9661,
+          "sha256": "11fa8352cc70078b87041bdc1a3081a0fe970028b5f910ffc026d9db82d87b04"
+        },
+        {
+          "path": "outputs/rank-shallow-seed42/rank_run_io.py",
+          "bytes": 2813,
+          "sha256": "950811fba4e985ef55b580f3dbff5466dcef6ee16f5a900d0c6c168123765a72"
+        },
+        {
+          "path": "outputs/rank-shallow-seed42/rank-allocation-audit.json",
+          "bytes": 35379,
+          "sha256": "616b2fb62c3be69277068d2eb2fb4cc6b3a0ffc36b7a27a4d14f7f5eec8116ef"
+        }
+      ],
+      "checkpoint_files": [
+        {
+          "path": "outputs/rank-shallow-seed42/epoch-3/adapter/adapter_config.json",
+          "bytes": 4396,
+          "sha256": "2b4bc1efdec4e58557521ece26bcab58722e9e12fdf76e6fce256d7d82fcfff5"
+        },
+        {
+          "path": "outputs/rank-shallow-seed42/epoch-3/adapter/adapter_model.safetensors",
+          "bytes": 2377552,
+          "sha256": "3d373b1a2a84f5526589dcd3985bda73ee82af89c6a9fadb33cf7d3e2e00def8"
+        },
+        {
+          "path": "outputs/rank-shallow-seed42/epoch-3/adapter/README.md",
+          "bytes": 5286,
+          "sha256": "1cfd7802620f6577e00edb21fbf254e30c026916594bc06c909944eeede7b2f4"
+        },
+        {
+          "path": "outputs/rank-shallow-seed42/epoch-3/adapter/tokenizer.json",
+          "bytes": 3557778,
+          "sha256": "78b08a1784e213003306481feccd4279953b894f2e8d6f90de9b35a58efad3dd"
+        },
+        {
+          "path": "outputs/rank-shallow-seed42/epoch-3/adapter/tokenizer_config.json",
+          "bytes": 337,
+          "sha256": "3f71e67da0d25918430cb776a71173305afe9ffcb053639af70de36587292f1a"
+        }
+      ]
+    },
+    {
+      "scheme": "shallow",
+      "seed": 43,
+      "block_ranks": [
+        8,
+        8,
+        8,
+        8,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "best_epoch": 3,
+      "checkpoint_path": "outputs/rank-shallow-seed43/epoch-3/adapter",
+      "checkpoint_absolute": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-shallow-seed43\\epoch-3\\adapter",
+      "internal_validation": {
+        "loss": 0.25187819347963697,
+        "accuracy": 0.9223459539717892,
+        "macro_f1": 0.9212005463605963,
+        "count": 6735
+      },
+      "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "configuration_and_code": [
+        {
+          "path": "outputs/rank-shallow-seed43/config.json",
+          "bytes": 1725,
+          "sha256": "4839069969688b8e43ae39d574ee364c81d8b88c88148ef61d1e9c6a23902a2c"
+        },
+        {
+          "path": "outputs/rank-shallow-seed43/results.json",
+          "bytes": 1494,
+          "sha256": "f2276c8a5a1b3472d4941d2c8f10a95832c0c8bcfe445e2608ef257bd144907e"
+        },
+        {
+          "path": "outputs/rank-shallow-seed43/history.json",
+          "bytes": 841,
+          "sha256": "7c4ad586a25ac6af96ef59d10d2e4887f42508a6800cabeda6c4c4716c15974f"
+        },
+        {
+          "path": "outputs/rank-shallow-seed43/parameter-audit.json",
+          "bytes": 10411,
+          "sha256": "d85e6614d2758f56e9bad4a7149455ea35643263838dc211caebd2a8e9670bee"
+        },
+        {
+          "path": "outputs/rank-shallow-seed43/data-model-manifest.json",
+          "bytes": 953,
+          "sha256": "3546f181282e2db88c05a403fc29df35196dbfe0e725fa66c0a6f4ea83993230"
+        },
+        {
+          "path": "outputs/rank-shallow-seed43/run_rank_allocation.py",
+          "bytes": 14684,
+          "sha256": "82312a067c26a12eff08a11e6f551a78d6c017c7db35c66d16c2534551118366"
+        },
+        {
+          "path": "outputs/rank-shallow-seed43/rank_allocation.py",
+          "bytes": 9661,
+          "sha256": "11fa8352cc70078b87041bdc1a3081a0fe970028b5f910ffc026d9db82d87b04"
+        },
+        {
+          "path": "outputs/rank-shallow-seed43/rank_run_io.py",
+          "bytes": 2813,
+          "sha256": "950811fba4e985ef55b580f3dbff5466dcef6ee16f5a900d0c6c168123765a72"
+        },
+        {
+          "path": "outputs/rank-shallow-seed43/rank-allocation-audit.json",
+          "bytes": 35379,
+          "sha256": "616b2fb62c3be69277068d2eb2fb4cc6b3a0ffc36b7a27a4d14f7f5eec8116ef"
+        }
+      ],
+      "checkpoint_files": [
+        {
+          "path": "outputs/rank-shallow-seed43/epoch-3/adapter/adapter_config.json",
+          "bytes": 4396,
+          "sha256": "8a5439a2fe5d854b07d97742c06d1f86b9ac61c34bab2bea54bfb71c1a0f3a51"
+        },
+        {
+          "path": "outputs/rank-shallow-seed43/epoch-3/adapter/adapter_model.safetensors",
+          "bytes": 2377552,
+          "sha256": "4a663203369d6c3a1f339e165c91332b568abf8df7ae958a5d118517609cdc88"
+        },
+        {
+          "path": "outputs/rank-shallow-seed43/epoch-3/adapter/README.md",
+          "bytes": 5286,
+          "sha256": "1cfd7802620f6577e00edb21fbf254e30c026916594bc06c909944eeede7b2f4"
+        },
+        {
+          "path": "outputs/rank-shallow-seed43/epoch-3/adapter/tokenizer.json",
+          "bytes": 3557778,
+          "sha256": "78b08a1784e213003306481feccd4279953b894f2e8d6f90de9b35a58efad3dd"
+        },
+        {
+          "path": "outputs/rank-shallow-seed43/epoch-3/adapter/tokenizer_config.json",
+          "bytes": 337,
+          "sha256": "3f71e67da0d25918430cb776a71173305afe9ffcb053639af70de36587292f1a"
+        }
+      ]
+    },
+    {
+      "scheme": "shallow",
+      "seed": 44,
+      "block_ranks": [
+        8,
+        8,
+        8,
+        8,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "best_epoch": 3,
+      "checkpoint_path": "outputs/rank-shallow-seed44/epoch-3/adapter",
+      "checkpoint_absolute": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-shallow-seed44\\epoch-3\\adapter",
+      "internal_validation": {
+        "loss": 0.26377788641771444,
+        "accuracy": 0.9205642167780252,
+        "macro_f1": 0.9195010610652554,
+        "count": 6735
+      },
+      "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "configuration_and_code": [
+        {
+          "path": "outputs/rank-shallow-seed44/config.json",
+          "bytes": 1725,
+          "sha256": "bdc5df59804f2fc24361ce65c8357a802de86ea30b5ce6a76f9f3a7d8f5fc493"
+        },
+        {
+          "path": "outputs/rank-shallow-seed44/results.json",
+          "bytes": 1495,
+          "sha256": "d0cfb8249b9b71575557787c89d799ab1e176c3b0efa81ff9fdfb5be74b7f5e4"
+        },
+        {
+          "path": "outputs/rank-shallow-seed44/history.json",
+          "bytes": 842,
+          "sha256": "5d2d6e18f2ed9ed7502f3f9b37263a7c16933019d4db9bd5df37cf9d0fddf3cd"
+        },
+        {
+          "path": "outputs/rank-shallow-seed44/parameter-audit.json",
+          "bytes": 10411,
+          "sha256": "d85e6614d2758f56e9bad4a7149455ea35643263838dc211caebd2a8e9670bee"
+        },
+        {
+          "path": "outputs/rank-shallow-seed44/data-model-manifest.json",
+          "bytes": 953,
+          "sha256": "3546f181282e2db88c05a403fc29df35196dbfe0e725fa66c0a6f4ea83993230"
+        },
+        {
+          "path": "outputs/rank-shallow-seed44/run_rank_allocation.py",
+          "bytes": 14684,
+          "sha256": "82312a067c26a12eff08a11e6f551a78d6c017c7db35c66d16c2534551118366"
+        },
+        {
+          "path": "outputs/rank-shallow-seed44/rank_allocation.py",
+          "bytes": 9661,
+          "sha256": "11fa8352cc70078b87041bdc1a3081a0fe970028b5f910ffc026d9db82d87b04"
+        },
+        {
+          "path": "outputs/rank-shallow-seed44/rank_run_io.py",
+          "bytes": 2813,
+          "sha256": "950811fba4e985ef55b580f3dbff5466dcef6ee16f5a900d0c6c168123765a72"
+        },
+        {
+          "path": "outputs/rank-shallow-seed44/rank-allocation-audit.json",
+          "bytes": 35379,
+          "sha256": "616b2fb62c3be69277068d2eb2fb4cc6b3a0ffc36b7a27a4d14f7f5eec8116ef"
+        }
+      ],
+      "checkpoint_files": [
+        {
+          "path": "outputs/rank-shallow-seed44/epoch-3/adapter/adapter_config.json",
+          "bytes": 4396,
+          "sha256": "8a5439a2fe5d854b07d97742c06d1f86b9ac61c34bab2bea54bfb71c1a0f3a51"
+        },
+        {
+          "path": "outputs/rank-shallow-seed44/epoch-3/adapter/adapter_model.safetensors",
+          "bytes": 2377552,
+          "sha256": "7e76210cf66c31820927e780c1c25123d2a4e967e417ca1bcf8b93cf04e73bd8"
+        },
+        {
+          "path": "outputs/rank-shallow-seed44/epoch-3/adapter/README.md",
+          "bytes": 5286,
+          "sha256": "1cfd7802620f6577e00edb21fbf254e30c026916594bc06c909944eeede7b2f4"
+        },
+        {
+          "path": "outputs/rank-shallow-seed44/epoch-3/adapter/tokenizer.json",
+          "bytes": 3557778,
+          "sha256": "78b08a1784e213003306481feccd4279953b894f2e8d6f90de9b35a58efad3dd"
+        },
+        {
+          "path": "outputs/rank-shallow-seed44/epoch-3/adapter/tokenizer_config.json",
+          "bytes": 337,
+          "sha256": "3f71e67da0d25918430cb776a71173305afe9ffcb053639af70de36587292f1a"
+        }
+      ]
+    },
+    {
+      "scheme": "middle",
+      "seed": 42,
+      "block_ranks": [
+        2,
+        2,
+        2,
+        2,
+        8,
+        8,
+        8,
+        8,
+        2,
+        2,
+        2,
+        2
+      ],
+      "best_epoch": 3,
+      "checkpoint_path": "outputs/rank-middle-seed42/epoch-3/adapter",
+      "checkpoint_absolute": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-middle-seed42\\epoch-3\\adapter",
+      "internal_validation": {
+        "loss": 0.2500209050673408,
+        "accuracy": 0.9211581291759465,
+        "macro_f1": 0.9200751028554358,
+        "count": 6735
+      },
+      "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "configuration_and_code": [
+        {
+          "path": "outputs/rank-middle-seed42/config.json",
+          "bytes": 1723,
+          "sha256": "a89a1b29b292f7c02f7312f3c422ff803150fae0f0afa44e80e015670577f2c8"
+        },
+        {
+          "path": "outputs/rank-middle-seed42/results.json",
+          "bytes": 1495,
+          "sha256": "f2dd8fd54733fb6b9ce59f9100fb510152dfcdc3b22f3efd1bf63d0ac9a7d728"
+        },
+        {
+          "path": "outputs/rank-middle-seed42/history.json",
+          "bytes": 843,
+          "sha256": "0d4c3e737a19b57c0d424722f5cb1c8a2f64fdd4863c1ef0954d3a089964e99b"
+        },
+        {
+          "path": "outputs/rank-middle-seed42/parameter-audit.json",
+          "bytes": 10411,
+          "sha256": "de59ad83d2ee48b66cf4d3ee3184fa9a7b41422208639062786e7971ce38d35b"
+        },
+        {
+          "path": "outputs/rank-middle-seed42/data-model-manifest.json",
+          "bytes": 953,
+          "sha256": "3546f181282e2db88c05a403fc29df35196dbfe0e725fa66c0a6f4ea83993230"
+        },
+        {
+          "path": "outputs/rank-middle-seed42/run_rank_allocation.py",
+          "bytes": 14684,
+          "sha256": "82312a067c26a12eff08a11e6f551a78d6c017c7db35c66d16c2534551118366"
+        },
+        {
+          "path": "outputs/rank-middle-seed42/rank_allocation.py",
+          "bytes": 9661,
+          "sha256": "11fa8352cc70078b87041bdc1a3081a0fe970028b5f910ffc026d9db82d87b04"
+        },
+        {
+          "path": "outputs/rank-middle-seed42/rank_run_io.py",
+          "bytes": 2813,
+          "sha256": "950811fba4e985ef55b580f3dbff5466dcef6ee16f5a900d0c6c168123765a72"
+        },
+        {
+          "path": "outputs/rank-middle-seed42/rank-allocation-audit.json",
+          "bytes": 35378,
+          "sha256": "4e2cef4492aac1198005ab20d006d3ed0116b1eb2d8f542525fb0fd3226f5fac"
+        }
+      ],
+      "checkpoint_files": [
+        {
+          "path": "outputs/rank-middle-seed42/epoch-3/adapter/adapter_config.json",
+          "bytes": 4396,
+          "sha256": "e1fa253ba127758b917cb991ad23db92d0fcadf755c7fcd5a691b91c8c05bc3e"
+        },
+        {
+          "path": "outputs/rank-middle-seed42/epoch-3/adapter/adapter_model.safetensors",
+          "bytes": 2377496,
+          "sha256": "372d6fcd4c8f8009f077ac78b8a9a1999136ab14725f750339e4cfb50e6aa369"
+        },
+        {
+          "path": "outputs/rank-middle-seed42/epoch-3/adapter/README.md",
+          "bytes": 5286,
+          "sha256": "1cfd7802620f6577e00edb21fbf254e30c026916594bc06c909944eeede7b2f4"
+        },
+        {
+          "path": "outputs/rank-middle-seed42/epoch-3/adapter/tokenizer.json",
+          "bytes": 3557778,
+          "sha256": "78b08a1784e213003306481feccd4279953b894f2e8d6f90de9b35a58efad3dd"
+        },
+        {
+          "path": "outputs/rank-middle-seed42/epoch-3/adapter/tokenizer_config.json",
+          "bytes": 337,
+          "sha256": "3f71e67da0d25918430cb776a71173305afe9ffcb053639af70de36587292f1a"
+        }
+      ]
+    },
+    {
+      "scheme": "middle",
+      "seed": 43,
+      "block_ranks": [
+        2,
+        2,
+        2,
+        2,
+        8,
+        8,
+        8,
+        8,
+        2,
+        2,
+        2,
+        2
+      ],
+      "best_epoch": 3,
+      "checkpoint_path": "outputs/rank-middle-seed43/epoch-3/adapter",
+      "checkpoint_absolute": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-middle-seed43\\epoch-3\\adapter",
+      "internal_validation": {
+        "loss": 0.2528067933410716,
+        "accuracy": 0.9210096510764663,
+        "macro_f1": 0.919938568220897,
+        "count": 6735
+      },
+      "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "configuration_and_code": [
+        {
+          "path": "outputs/rank-middle-seed43/config.json",
+          "bytes": 1723,
+          "sha256": "cd1bb6c705cbc07532dfa80a5c85f5d8dd0d9c165b4d0a6841a7a6555542a803"
+        },
+        {
+          "path": "outputs/rank-middle-seed43/results.json",
+          "bytes": 1491,
+          "sha256": "a05128e0e8f35481caf6fdf4b3fa5519d3334627d0a046d9abd6e9b2d11f1dbf"
+        },
+        {
+          "path": "outputs/rank-middle-seed43/history.json",
+          "bytes": 840,
+          "sha256": "3c5621cd733c4a89a46b0f930a9efc89a8f0985377408b7c812888b2b830813b"
+        },
+        {
+          "path": "outputs/rank-middle-seed43/parameter-audit.json",
+          "bytes": 10411,
+          "sha256": "de59ad83d2ee48b66cf4d3ee3184fa9a7b41422208639062786e7971ce38d35b"
+        },
+        {
+          "path": "outputs/rank-middle-seed43/data-model-manifest.json",
+          "bytes": 953,
+          "sha256": "3546f181282e2db88c05a403fc29df35196dbfe0e725fa66c0a6f4ea83993230"
+        },
+        {
+          "path": "outputs/rank-middle-seed43/run_rank_allocation.py",
+          "bytes": 14684,
+          "sha256": "82312a067c26a12eff08a11e6f551a78d6c017c7db35c66d16c2534551118366"
+        },
+        {
+          "path": "outputs/rank-middle-seed43/rank_allocation.py",
+          "bytes": 9661,
+          "sha256": "11fa8352cc70078b87041bdc1a3081a0fe970028b5f910ffc026d9db82d87b04"
+        },
+        {
+          "path": "outputs/rank-middle-seed43/rank_run_io.py",
+          "bytes": 2813,
+          "sha256": "950811fba4e985ef55b580f3dbff5466dcef6ee16f5a900d0c6c168123765a72"
+        },
+        {
+          "path": "outputs/rank-middle-seed43/rank-allocation-audit.json",
+          "bytes": 35378,
+          "sha256": "4e2cef4492aac1198005ab20d006d3ed0116b1eb2d8f542525fb0fd3226f5fac"
+        }
+      ],
+      "checkpoint_files": [
+        {
+          "path": "outputs/rank-middle-seed43/epoch-3/adapter/adapter_config.json",
+          "bytes": 4396,
+          "sha256": "e1fa253ba127758b917cb991ad23db92d0fcadf755c7fcd5a691b91c8c05bc3e"
+        },
+        {
+          "path": "outputs/rank-middle-seed43/epoch-3/adapter/adapter_model.safetensors",
+          "bytes": 2377496,
+          "sha256": "b6c1bde08027d945907b27a6b76ed7d22f57f87d45f32c76c05ab14d00234d8b"
+        },
+        {
+          "path": "outputs/rank-middle-seed43/epoch-3/adapter/README.md",
+          "bytes": 5286,
+          "sha256": "1cfd7802620f6577e00edb21fbf254e30c026916594bc06c909944eeede7b2f4"
+        },
+        {
+          "path": "outputs/rank-middle-seed43/epoch-3/adapter/tokenizer.json",
+          "bytes": 3557778,
+          "sha256": "78b08a1784e213003306481feccd4279953b894f2e8d6f90de9b35a58efad3dd"
+        },
+        {
+          "path": "outputs/rank-middle-seed43/epoch-3/adapter/tokenizer_config.json",
+          "bytes": 337,
+          "sha256": "3f71e67da0d25918430cb776a71173305afe9ffcb053639af70de36587292f1a"
+        }
+      ]
+    },
+    {
+      "scheme": "middle",
+      "seed": 44,
+      "block_ranks": [
+        2,
+        2,
+        2,
+        2,
+        8,
+        8,
+        8,
+        8,
+        2,
+        2,
+        2,
+        2
+      ],
+      "best_epoch": 3,
+      "checkpoint_path": "outputs/rank-middle-seed44/epoch-3/adapter",
+      "checkpoint_absolute": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-middle-seed44\\epoch-3\\adapter",
+      "internal_validation": {
+        "loss": 0.2579459081262173,
+        "accuracy": 0.9175946547884187,
+        "macro_f1": 0.9164093466780804,
+        "count": 6735
+      },
+      "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "configuration_and_code": [
+        {
+          "path": "outputs/rank-middle-seed44/config.json",
+          "bytes": 1723,
+          "sha256": "624337770fdcbe34e3f89b2745e5c73a98e1a5c2e8406fb9fe5ba03da52ef437"
+        },
+        {
+          "path": "outputs/rank-middle-seed44/results.json",
+          "bytes": 1493,
+          "sha256": "cb6cc87b2f2a71310f1d72533b10cebdb00877d423b42bc91b3dda92cdb366db"
+        },
+        {
+          "path": "outputs/rank-middle-seed44/history.json",
+          "bytes": 841,
+          "sha256": "64f8b2fcf045fabaa69c777ce8e260dfc69775221f5c29a65686c61744a15ad1"
+        },
+        {
+          "path": "outputs/rank-middle-seed44/parameter-audit.json",
+          "bytes": 10411,
+          "sha256": "de59ad83d2ee48b66cf4d3ee3184fa9a7b41422208639062786e7971ce38d35b"
+        },
+        {
+          "path": "outputs/rank-middle-seed44/data-model-manifest.json",
+          "bytes": 953,
+          "sha256": "3546f181282e2db88c05a403fc29df35196dbfe0e725fa66c0a6f4ea83993230"
+        },
+        {
+          "path": "outputs/rank-middle-seed44/run_rank_allocation.py",
+          "bytes": 14684,
+          "sha256": "82312a067c26a12eff08a11e6f551a78d6c017c7db35c66d16c2534551118366"
+        },
+        {
+          "path": "outputs/rank-middle-seed44/rank_allocation.py",
+          "bytes": 9661,
+          "sha256": "11fa8352cc70078b87041bdc1a3081a0fe970028b5f910ffc026d9db82d87b04"
+        },
+        {
+          "path": "outputs/rank-middle-seed44/rank_run_io.py",
+          "bytes": 2813,
+          "sha256": "950811fba4e985ef55b580f3dbff5466dcef6ee16f5a900d0c6c168123765a72"
+        },
+        {
+          "path": "outputs/rank-middle-seed44/rank-allocation-audit.json",
+          "bytes": 35378,
+          "sha256": "4e2cef4492aac1198005ab20d006d3ed0116b1eb2d8f542525fb0fd3226f5fac"
+        }
+      ],
+      "checkpoint_files": [
+        {
+          "path": "outputs/rank-middle-seed44/epoch-3/adapter/adapter_config.json",
+          "bytes": 4396,
+          "sha256": "c360886acb8164a4efd60fcd80b8b93d2f67f1ea23feac883c10377b836b875b"
+        },
+        {
+          "path": "outputs/rank-middle-seed44/epoch-3/adapter/adapter_model.safetensors",
+          "bytes": 2377496,
+          "sha256": "d3858d8cf5db146b5cb98fadc8419aa6bee89afacdf40366458544b008dc9f2a"
+        },
+        {
+          "path": "outputs/rank-middle-seed44/epoch-3/adapter/README.md",
+          "bytes": 5286,
+          "sha256": "1cfd7802620f6577e00edb21fbf254e30c026916594bc06c909944eeede7b2f4"
+        },
+        {
+          "path": "outputs/rank-middle-seed44/epoch-3/adapter/tokenizer.json",
+          "bytes": 3557778,
+          "sha256": "78b08a1784e213003306481feccd4279953b894f2e8d6f90de9b35a58efad3dd"
+        },
+        {
+          "path": "outputs/rank-middle-seed44/epoch-3/adapter/tokenizer_config.json",
+          "bytes": 337,
+          "sha256": "3f71e67da0d25918430cb776a71173305afe9ffcb053639af70de36587292f1a"
+        }
+      ]
+    },
+    {
+      "scheme": "deep",
+      "seed": 42,
+      "block_ranks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        8,
+        8,
+        8,
+        8
+      ],
+      "best_epoch": 3,
+      "checkpoint_path": "outputs/rank-deep-seed42/epoch-3/adapter",
+      "checkpoint_absolute": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-deep-seed42\\epoch-3\\adapter",
+      "internal_validation": {
+        "loss": 0.2623938266953292,
+        "accuracy": 0.9167037861915367,
+        "macro_f1": 0.9155237769087301,
+        "count": 6735
+      },
+      "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "configuration_and_code": [
+        {
+          "path": "outputs/rank-deep-seed42/config.json",
+          "bytes": 1719,
+          "sha256": "b57cf1af7e902deceb9744f4ada0da857c77827b84657a833106dc8f6e706f69"
+        },
+        {
+          "path": "outputs/rank-deep-seed42/results.json",
+          "bytes": 1492,
+          "sha256": "a457e41b445f8dd2f0396568ed559813fd855292310a9739c1a3f5cdbc836519"
+        },
+        {
+          "path": "outputs/rank-deep-seed42/history.json",
+          "bytes": 842,
+          "sha256": "5491c65c4df5e3b746e0eab094d56c3864930f1b9e43c8d7f9af3ce738e9eaea"
+        },
+        {
+          "path": "outputs/rank-deep-seed42/parameter-audit.json",
+          "bytes": 10411,
+          "sha256": "2d322d20517b40f75917a77a97b21c20991ee7e67681c49118761636dc817ee7"
+        },
+        {
+          "path": "outputs/rank-deep-seed42/data-model-manifest.json",
+          "bytes": 953,
+          "sha256": "3546f181282e2db88c05a403fc29df35196dbfe0e725fa66c0a6f4ea83993230"
+        },
+        {
+          "path": "outputs/rank-deep-seed42/run_rank_allocation.py",
+          "bytes": 14684,
+          "sha256": "82312a067c26a12eff08a11e6f551a78d6c017c7db35c66d16c2534551118366"
+        },
+        {
+          "path": "outputs/rank-deep-seed42/rank_allocation.py",
+          "bytes": 9661,
+          "sha256": "11fa8352cc70078b87041bdc1a3081a0fe970028b5f910ffc026d9db82d87b04"
+        },
+        {
+          "path": "outputs/rank-deep-seed42/rank_run_io.py",
+          "bytes": 2813,
+          "sha256": "950811fba4e985ef55b580f3dbff5466dcef6ee16f5a900d0c6c168123765a72"
+        },
+        {
+          "path": "outputs/rank-deep-seed42/rank-allocation-audit.json",
+          "bytes": 35376,
+          "sha256": "2aec3bf9dc55040b4fa16d79231873618f9c2846f16d18ba69c6b37eea40c136"
+        }
+      ],
+      "checkpoint_files": [
+        {
+          "path": "outputs/rank-deep-seed42/epoch-3/adapter/adapter_config.json",
+          "bytes": 4396,
+          "sha256": "4c990c6ec014f5a301a7ab731c341bfa36c9200f1f9bd90fa27dd1990f35959c"
+        },
+        {
+          "path": "outputs/rank-deep-seed42/epoch-3/adapter/adapter_model.safetensors",
+          "bytes": 2377544,
+          "sha256": "9a6a6de3cd2204aaf61e5ac6401d16e97010be45d8ee9599a77e734ea5a78cfa"
+        },
+        {
+          "path": "outputs/rank-deep-seed42/epoch-3/adapter/README.md",
+          "bytes": 5286,
+          "sha256": "1cfd7802620f6577e00edb21fbf254e30c026916594bc06c909944eeede7b2f4"
+        },
+        {
+          "path": "outputs/rank-deep-seed42/epoch-3/adapter/tokenizer.json",
+          "bytes": 3557778,
+          "sha256": "78b08a1784e213003306481feccd4279953b894f2e8d6f90de9b35a58efad3dd"
+        },
+        {
+          "path": "outputs/rank-deep-seed42/epoch-3/adapter/tokenizer_config.json",
+          "bytes": 337,
+          "sha256": "3f71e67da0d25918430cb776a71173305afe9ffcb053639af70de36587292f1a"
+        }
+      ]
+    },
+    {
+      "scheme": "deep",
+      "seed": 43,
+      "block_ranks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        8,
+        8,
+        8,
+        8
+      ],
+      "best_epoch": 3,
+      "checkpoint_path": "outputs/rank-deep-seed43/epoch-3/adapter",
+      "checkpoint_absolute": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-deep-seed43\\epoch-3\\adapter",
+      "internal_validation": {
+        "loss": 0.2512344506061024,
+        "accuracy": 0.9227913882702301,
+        "macro_f1": 0.9217225526485233,
+        "count": 6735
+      },
+      "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "configuration_and_code": [
+        {
+          "path": "outputs/rank-deep-seed43/config.json",
+          "bytes": 1719,
+          "sha256": "fa300cf34b6b323742aa5f9987a5a27db526d281332d78c97f9fdb1e7b691b8e"
+        },
+        {
+          "path": "outputs/rank-deep-seed43/results.json",
+          "bytes": 1491,
+          "sha256": "49a140a01d09a9336729d3116bedd131252a2ae3a1fe0d36bf534ced7e0c1592"
+        },
+        {
+          "path": "outputs/rank-deep-seed43/history.json",
+          "bytes": 841,
+          "sha256": "40d36316c2d4091f4f1d9ebbf429025f284118b6488dcdbf42136c98f45afd15"
+        },
+        {
+          "path": "outputs/rank-deep-seed43/parameter-audit.json",
+          "bytes": 10411,
+          "sha256": "2d322d20517b40f75917a77a97b21c20991ee7e67681c49118761636dc817ee7"
+        },
+        {
+          "path": "outputs/rank-deep-seed43/data-model-manifest.json",
+          "bytes": 953,
+          "sha256": "3546f181282e2db88c05a403fc29df35196dbfe0e725fa66c0a6f4ea83993230"
+        },
+        {
+          "path": "outputs/rank-deep-seed43/run_rank_allocation.py",
+          "bytes": 14684,
+          "sha256": "82312a067c26a12eff08a11e6f551a78d6c017c7db35c66d16c2534551118366"
+        },
+        {
+          "path": "outputs/rank-deep-seed43/rank_allocation.py",
+          "bytes": 9661,
+          "sha256": "11fa8352cc70078b87041bdc1a3081a0fe970028b5f910ffc026d9db82d87b04"
+        },
+        {
+          "path": "outputs/rank-deep-seed43/rank_run_io.py",
+          "bytes": 2813,
+          "sha256": "950811fba4e985ef55b580f3dbff5466dcef6ee16f5a900d0c6c168123765a72"
+        },
+        {
+          "path": "outputs/rank-deep-seed43/rank-allocation-audit.json",
+          "bytes": 35376,
+          "sha256": "2aec3bf9dc55040b4fa16d79231873618f9c2846f16d18ba69c6b37eea40c136"
+        }
+      ],
+      "checkpoint_files": [
+        {
+          "path": "outputs/rank-deep-seed43/epoch-3/adapter/adapter_config.json",
+          "bytes": 4396,
+          "sha256": "324d6cff9b9c2a6cf73cedbb7067d90f1ddc0a44a75b4ad6eee3877cf63999ec"
+        },
+        {
+          "path": "outputs/rank-deep-seed43/epoch-3/adapter/adapter_model.safetensors",
+          "bytes": 2377544,
+          "sha256": "06c9dd82446a21df70e5e3d8469aca6797239a5fadf49497095373f3afe175af"
+        },
+        {
+          "path": "outputs/rank-deep-seed43/epoch-3/adapter/README.md",
+          "bytes": 5286,
+          "sha256": "1cfd7802620f6577e00edb21fbf254e30c026916594bc06c909944eeede7b2f4"
+        },
+        {
+          "path": "outputs/rank-deep-seed43/epoch-3/adapter/tokenizer.json",
+          "bytes": 3557778,
+          "sha256": "78b08a1784e213003306481feccd4279953b894f2e8d6f90de9b35a58efad3dd"
+        },
+        {
+          "path": "outputs/rank-deep-seed43/epoch-3/adapter/tokenizer_config.json",
+          "bytes": 337,
+          "sha256": "3f71e67da0d25918430cb776a71173305afe9ffcb053639af70de36587292f1a"
+        }
+      ]
+    },
+    {
+      "scheme": "deep",
+      "seed": 44,
+      "block_ranks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        8,
+        8,
+        8,
+        8
+      ],
+      "best_epoch": 3,
+      "checkpoint_path": "outputs/rank-deep-seed44/epoch-3/adapter",
+      "checkpoint_absolute": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-deep-seed44\\epoch-3\\adapter",
+      "internal_validation": {
+        "loss": 0.257473101122851,
+        "accuracy": 0.9183370452858204,
+        "macro_f1": 0.9172640200325489,
+        "count": 6735
+      },
+      "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "configuration_and_code": [
+        {
+          "path": "outputs/rank-deep-seed44/config.json",
+          "bytes": 1719,
+          "sha256": "e04c479af017fb0cf334f7a9ab7cf6b11d5568e55cc2d112c14fb218c50de21a"
+        },
+        {
+          "path": "outputs/rank-deep-seed44/results.json",
+          "bytes": 1490,
+          "sha256": "49da5349841f9894c3fc7efc54a7d6e73b3d13ff46c18fb47cde4e7c81cb5670"
+        },
+        {
+          "path": "outputs/rank-deep-seed44/history.json",
+          "bytes": 841,
+          "sha256": "e0e6624bdaf998da799963850f802721226e94758a08c17fd80f852d3f7de263"
+        },
+        {
+          "path": "outputs/rank-deep-seed44/parameter-audit.json",
+          "bytes": 10411,
+          "sha256": "2d322d20517b40f75917a77a97b21c20991ee7e67681c49118761636dc817ee7"
+        },
+        {
+          "path": "outputs/rank-deep-seed44/data-model-manifest.json",
+          "bytes": 953,
+          "sha256": "3546f181282e2db88c05a403fc29df35196dbfe0e725fa66c0a6f4ea83993230"
+        },
+        {
+          "path": "outputs/rank-deep-seed44/run_rank_allocation.py",
+          "bytes": 14684,
+          "sha256": "82312a067c26a12eff08a11e6f551a78d6c017c7db35c66d16c2534551118366"
+        },
+        {
+          "path": "outputs/rank-deep-seed44/rank_allocation.py",
+          "bytes": 9661,
+          "sha256": "11fa8352cc70078b87041bdc1a3081a0fe970028b5f910ffc026d9db82d87b04"
+        },
+        {
+          "path": "outputs/rank-deep-seed44/rank_run_io.py",
+          "bytes": 2813,
+          "sha256": "950811fba4e985ef55b580f3dbff5466dcef6ee16f5a900d0c6c168123765a72"
+        },
+        {
+          "path": "outputs/rank-deep-seed44/rank-allocation-audit.json",
+          "bytes": 35376,
+          "sha256": "2aec3bf9dc55040b4fa16d79231873618f9c2846f16d18ba69c6b37eea40c136"
+        }
+      ],
+      "checkpoint_files": [
+        {
+          "path": "outputs/rank-deep-seed44/epoch-3/adapter/adapter_config.json",
+          "bytes": 4396,
+          "sha256": "02a70df4f0e6988b6fb6e77fd4e2d03fdfa8dc52751550245f9c0ca154491385"
+        },
+        {
+          "path": "outputs/rank-deep-seed44/epoch-3/adapter/adapter_model.safetensors",
+          "bytes": 2377544,
+          "sha256": "bf3db06cd0930b99613f2e4c1dade1ad96be77539705880345f0a0626bc709e5"
+        },
+        {
+          "path": "outputs/rank-deep-seed44/epoch-3/adapter/README.md",
+          "bytes": 5286,
+          "sha256": "1cfd7802620f6577e00edb21fbf254e30c026916594bc06c909944eeede7b2f4"
+        },
+        {
+          "path": "outputs/rank-deep-seed44/epoch-3/adapter/tokenizer.json",
+          "bytes": 3557778,
+          "sha256": "78b08a1784e213003306481feccd4279953b894f2e8d6f90de9b35a58efad3dd"
+        },
+        {
+          "path": "outputs/rank-deep-seed44/epoch-3/adapter/tokenizer_config.json",
+          "bytes": 337,
+          "sha256": "3f71e67da0d25918430cb776a71173305afe9ffcb053639af70de36587292f1a"
+        }
+      ]
+    }
+  ],
+  "user_authorization": {
+    "instruction": "冻结了吧，做到最后",
+    "time": "2026-12-03T16:51:26.035149+08:00",
+    "scope": "User confirms current settings and authorizes final evaluation; individual B/D/E confirmations not claimed"
+  },
+  "final_evaluation_script": {
+    "path": "outputs/evaluate_member_c_final.py",
+    "sha256": "ddb181de8a89fea2886d6aa0bee5e0ac06d92b566bb45f43a7f1967f79be81bf"
+  }
+}

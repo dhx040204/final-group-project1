@@ -1,0 +1,114 @@
+{
+  "status": "awaiting_team_freeze",
+  "evaluation_split": "internal_validation",
+  "runs": [
+    {
+      "scheme": "uniform",
+      "seed": 42,
+      "best_epoch": 3,
+      "accuracy": 0.9190794357832219,
+      "macro_f1": 0.9180245748838638,
+      "source": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\baseline-full-seed42\\results.json",
+      "best_adapter": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\baseline-full-seed42\\epoch-3\\adapter"
+    },
+    {
+      "scheme": "uniform",
+      "seed": 43,
+      "best_epoch": 3,
+      "accuracy": 0.9204157386785449,
+      "macro_f1": 0.9193253396150314,
+      "source": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\baseline-full-seed43\\results.json",
+      "best_adapter": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\baseline-full-seed43\\epoch-3\\adapter"
+    },
+    {
+      "scheme": "uniform",
+      "seed": 44,
+      "best_epoch": 3,
+      "accuracy": 0.9193763919821827,
+      "macro_f1": 0.9182916797825571,
+      "source": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\baseline-full-seed44\\results.json",
+      "best_adapter": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\baseline-full-seed44\\epoch-3\\adapter"
+    },
+    {
+      "scheme": "shallow",
+      "seed": 42,
+      "best_epoch": 3,
+      "accuracy": 0.9205642167780252,
+      "macro_f1": 0.9194331533806415,
+      "source": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-shallow-seed42\\results.json",
+      "best_adapter": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-shallow-seed42\\epoch-3\\adapter"
+    },
+    {
+      "scheme": "shallow",
+      "seed": 43,
+      "best_epoch": 3,
+      "accuracy": 0.9223459539717892,
+      "macro_f1": 0.9212005463605963,
+      "source": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-shallow-seed43\\results.json",
+      "best_adapter": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-shallow-seed43\\epoch-3\\adapter"
+    },
+    {
+      "scheme": "shallow",
+      "seed": 44,
+      "best_epoch": 3,
+      "accuracy": 0.9205642167780252,
+      "macro_f1": 0.9195010610652554,
+      "source": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-shallow-seed44\\results.json",
+      "best_adapter": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-shallow-seed44\\epoch-3\\adapter"
+    },
+    {
+      "scheme": "middle",
+      "seed": 42,
+      "best_epoch": 3,
+      "accuracy": 0.9211581291759465,
+      "macro_f1": 0.9200751028554358,
+      "source": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-middle-seed42\\results.json",
+      "best_adapter": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-middle-seed42\\epoch-3\\adapter"
+    },
+    {
+      "scheme": "middle",
+      "seed": 43,
+      "best_epoch": 3,
+      "accuracy": 0.9210096510764663,
+      "macro_f1": 0.919938568220897,
+      "source": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-middle-seed43\\results.json",
+      "best_adapter": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-middle-seed43\\epoch-3\\adapter"
+    },
+    {
+      "scheme": "middle",
+      "seed": 44,
+      "best_epoch": 3,
+      "accuracy": 0.9175946547884187,
+      "macro_f1": 0.9164093466780804,
+      "source": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-middle-seed44\\results.json",
+      "best_adapter": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-middle-seed44\\epoch-3\\adapter"
+    },
+    {
+      "scheme": "deep",
+      "seed": 42,
+      "best_epoch": 3,
+      "accuracy": 0.9167037861915367,
+      "macro_f1": 0.9155237769087301,
+      "source": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-deep-seed42\\results.json",
+      "best_adapter": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-deep-seed42\\epoch-3\\adapter"
+    },
+    {
+      "scheme": "deep",
+      "seed": 43,
+      "best_epoch": 3,
+      "accuracy": 0.9227913882702301,
+      "macro_f1": 0.9217225526485233,
+      "source": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-deep-seed43\\results.json",
+      "best_adapter": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-deep-seed43\\epoch-3\\adapter"
+    },
+    {
+      "scheme": "deep",
+      "seed": 44,
+      "best_epoch": 3,
+      "accuracy": 0.9183370452858204,
+      "macro_f1": 0.9172640200325489,
+      "source": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-deep-seed44\\results.json",
+      "best_adapter": "C:\\Users\\lenovo\\Desktop\\advance work\\lora-rank-allocation-main\\outputs\\rank-deep-seed44\\epoch-3\\adapter"
+    }
+  ]
+}

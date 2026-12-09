@@ -1,0 +1,123 @@
+{
+  "runs": [
+    {
+      "scheme": "shallow",
+      "seed": 42,
+      "status": "complete",
+      "training_log_rows": 22704,
+      "steps_contiguous": true,
+      "interrupted_tail_files": [],
+      "evidence": "No interrupted-tail archive found; continuous 1..22704 log. Absence does not independently prove no restart.",
+      "execution_log": "outputs/member-c-results/shallow-seed42.log",
+      "training_log": "outputs/rank-shallow-seed42/training.jsonl",
+      "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "elapsed_seconds": 850.7192468000576
+    },
+    {
+      "scheme": "shallow",
+      "seed": 43,
+      "status": "complete",
+      "training_log_rows": 22704,
+      "steps_contiguous": true,
+      "interrupted_tail_files": [],
+      "evidence": "No interrupted-tail archive found; continuous 1..22704 log. Absence does not independently prove no restart.",
+      "execution_log": "outputs/member-c-results/shallow-seed43.log",
+      "training_log": "outputs/rank-shallow-seed43/training.jsonl",
+      "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "elapsed_seconds": 814.9491763999686
+    },
+    {
+      "scheme": "shallow",
+      "seed": 44,
+      "status": "complete",
+      "training_log_rows": 22704,
+      "steps_contiguous": true,
+      "interrupted_tail_files": [],
+      "evidence": "No interrupted-tail archive found; continuous 1..22704 log. Absence does not independently prove no restart.",
+      "execution_log": "outputs/member-c-results/shallow-seed44.log",
+      "training_log": "outputs/rank-shallow-seed44/training.jsonl",
+      "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "elapsed_seconds": 820.5201969000045
+    },
+    {
+      "scheme": "middle",
+      "seed": 42,
+      "status": "complete",
+      "training_log_rows": 22704,
+      "steps_contiguous": true,
+      "interrupted_tail_files": [],
+      "evidence": "No interrupted-tail archive found; continuous 1..22704 log. Absence does not independently prove no restart.",
+      "execution_log": "outputs/member-c-results/middle-seed42.log",
+      "training_log": "outputs/rank-middle-seed42/training.jsonl",
+      "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "elapsed_seconds": 805.5793846000452
+    },
+    {
+      "scheme": "middle",
+      "seed": 43,
+      "status": "complete",
+      "training_log_rows": 22704,
+      "steps_contiguous": true,
+      "interrupted_tail_files": [],
+      "evidence": "No interrupted-tail archive found; continuous 1..22704 log. Absence does not independently prove no restart.",
+      "execution_log": "outputs/member-c-results/middle-seed43.log",
+      "training_log": "outputs/rank-middle-seed43/training.jsonl",
+      "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "elapsed_seconds": 830.1188259997871
+    },
+    {
+      "scheme": "middle",
+      "seed": 44,
+      "status": "complete",
+      "training_log_rows": 22704,
+      "steps_contiguous": true,
+      "interrupted_tail_files": [],
+      "evidence": "No interrupted-tail archive found; continuous 1..22704 log. Absence does not independently prove no restart.",
+      "execution_log": "outputs/member-c-results/middle-seed44.log",
+      "training_log": "outputs/rank-middle-seed44/training.jsonl",
+      "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "elapsed_seconds": 813.0260655998718
+    },
+    {
+      "scheme": "deep",
+      "seed": 42,
+      "status": "complete",
+      "training_log_rows": 22704,
+      "steps_contiguous": true,
+      "interrupted_tail_files": [],
+      "evidence": "No interrupted-tail archive found; continuous 1..22704 log. Absence does not independently prove no restart.",
+      "execution_log": "outputs/member-c-results/deep-seed42.log",
+      "training_log": "outputs/rank-deep-seed42/training.jsonl",
+      "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "elapsed_seconds": 803.4457788998261
+    },
+    {
+      "scheme": "deep",
+      "seed": 43,
+      "status": "complete",
+      "training_log_rows": 22704,
+      "steps_contiguous": true,
+      "interrupted_tail_files": [],
+      "evidence": "No interrupted-tail archive found; continuous 1..22704 log. Absence does not independently prove no restart.",
+      "execution_log": "outputs/member-c-results/deep-seed43.log",
+      "training_log": "outputs/rank-deep-seed43/training.jsonl",
+      "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "elapsed_seconds": 798.9298763000406
+    },
+    {
+      "scheme": "deep",
+      "seed": 44,
+      "status": "complete",
+      "training_log_rows": 22704,
+      "steps_contiguous": true,
+      "interrupted_tail_files": [],
+      "evidence": "No interrupted-tail archive found; continuous 1..22704 log. Absence does not independently prove no restart.",
+      "execution_log": "outputs/member-c-results/deep-seed44.log",
+      "training_log": "outputs/rank-deep-seed44/training.jsonl",
+      "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "elapsed_seconds": 811.9303575998638
+    }
+  ],
+  "scope": "nine formal C runs",
+  "initial_launch_note": "First hidden batch launch produced no run; foreground tool-managed batch launched successfully. No interruption archive found in nine formal runs."
+}

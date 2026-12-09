@@ -1,0 +1,13 @@
+{
+  "scheme": "uniform",
+  "seed": 43,
+  "best_epoch": 3,
+  "loss": 0.29053801457598427,
+  "accuracy": 0.9220183486238532,
+  "macro_f1": 0.9219489593370085,
+  "count": 872,
+  "accuracy_percent": 92.20183486238533,
+  "inference_and_prediction_save_seconds": 1.3624160999897867,
+  "checkpoint": "outputs/baseline-full-seed43/epoch-3/adapter",
+  "predictions": "outputs\\member-c-results\\final-evaluation\\uniform-seed43-predictions.json"
+}

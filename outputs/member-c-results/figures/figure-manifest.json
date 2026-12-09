@@ -1,0 +1,42 @@
+{
+  "figures": [
+    {
+      "figure": "validation-curves",
+      "formats": [
+        "png",
+        "pdf",
+        "svg"
+      ],
+      "data": "validation-curves.csv",
+      "caption": "Internal validation (n=6,735). Points: mean across seeds 42/43/44; error bars: sample SD (ddof=1).",
+      "source_manifest": "sources.json"
+    },
+    {
+      "figure": "best-checkpoint-comparison",
+      "formats": [
+        "png",
+        "pdf",
+        "svg"
+      ],
+      "data": "best-checkpoints.csv",
+      "caption": "Selected checkpoints on internal validation. Large point: mean; error bar: sample SD; small points: individual seeds. Hardware differs between A baseline and C runs.",
+      "source_manifest": "sources.json"
+    },
+    {
+      "figure": "paired-differences",
+      "formats": [
+        "png",
+        "pdf",
+        "svg"
+      ],
+      "data": "paired-differences.csv",
+      "caption": "Same-seed accuracy differences on internal validation; zero denotes equal accuracy. No significance claim.",
+      "source_manifest": "sources.json"
+    }
+  ],
+  "python": "3.13.5",
+  "matplotlib": "3.10.0",
+  "baseline_gpu": "RTX 5060 Laptop (A)",
+  "new_runs_gpu": "RTX 5080 Laptop (C)",
+  "final_evaluation": "not performed"
+}

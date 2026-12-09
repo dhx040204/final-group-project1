@@ -1,0 +1,13 @@
+{
+  "scheme": "deep",
+  "seed": 42,
+  "best_epoch": 3,
+  "loss": 0.3007343368217084,
+  "accuracy": 0.9162844036697247,
+  "macro_f1": 0.9162155367688964,
+  "count": 872,
+  "accuracy_percent": 91.62844036697247,
+  "inference_and_prediction_save_seconds": 1.3699848998803645,
+  "checkpoint": "outputs/rank-deep-seed42/epoch-3/adapter",
+  "predictions": "outputs\\member-c-results\\final-evaluation\\deep-seed42-predictions.json"
+}

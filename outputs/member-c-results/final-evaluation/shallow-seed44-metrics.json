@@ -1,0 +1,13 @@
+{
+  "scheme": "shallow",
+  "seed": 44,
+  "best_epoch": 3,
+  "loss": 0.31964500608411833,
+  "accuracy": 0.9162844036697247,
+  "macro_f1": 0.9162657932295469,
+  "count": 872,
+  "accuracy_percent": 91.62844036697247,
+  "inference_and_prediction_save_seconds": 1.3315783999860287,
+  "checkpoint": "outputs/rank-shallow-seed44/epoch-3/adapter",
+  "predictions": "outputs\\member-c-results\\final-evaluation\\shallow-seed44-predictions.json"
+}

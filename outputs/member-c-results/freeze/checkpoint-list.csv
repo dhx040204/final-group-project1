@@ -1,0 +1,13 @@
+﻿scheme,seed,best_epoch,checkpoint_path
+uniform,42,3,outputs/baseline-full-seed42/epoch-3/adapter
+uniform,43,3,outputs/baseline-full-seed43/epoch-3/adapter
+uniform,44,3,outputs/baseline-full-seed44/epoch-3/adapter
+shallow,42,3,outputs/rank-shallow-seed42/epoch-3/adapter
+shallow,43,3,outputs/rank-shallow-seed43/epoch-3/adapter
+shallow,44,3,outputs/rank-shallow-seed44/epoch-3/adapter
+middle,42,3,outputs/rank-middle-seed42/epoch-3/adapter
+middle,43,3,outputs/rank-middle-seed43/epoch-3/adapter
+middle,44,3,outputs/rank-middle-seed44/epoch-3/adapter
+deep,42,3,outputs/rank-deep-seed42/epoch-3/adapter
+deep,43,3,outputs/rank-deep-seed43/epoch-3/adapter
+deep,44,3,outputs/rank-deep-seed44/epoch-3/adapter
