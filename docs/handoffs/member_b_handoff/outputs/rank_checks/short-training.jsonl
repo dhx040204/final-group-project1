@@ -1,0 +1,21 @@
+{"event": "start", "scope": "random-gpt2-small-plus-synthetic-token-ids", "purpose": "Implementation smoke test, not a task-performance estimate", "seed": 42, "steps_per_scheme": 3, "device": "cuda", "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU", "packages": {"torch": "2.7.1+cu118", "peft": "0.17.1", "transformers": "4.53.2", "safetensors": "0.8.0"}, "python": "3.12.4", "platform": "Windows-11-10.0.22631-SP0", "cuda": "11.8", "precision": "float32", "attention": "deterministic; CUDA math SDPA enabled", "baseline_audit_file_supplied": false, "started_utc": "2026-11-26T11:51:33.846272+00:00", "batch": {"input_ids": [[32, 719, 513, 257, 50256, 50256, 50256, 50256], [40, 716, 257, 1813, 13, 50256, 50256, 50256]], "attention_mask": [[1, 1, 1, 1, 0, 0, 0, 0], [1, 1, 1, 1, 1, 0, 0, 0]], "labels": [0, 1]}}
+{"event": "initialization_verified", "scheme": "uniform", "classifier_sha256": "aa73903f371584ba8b9049b98666516d958001c0646338c518cf3fe6868fbabd"}
+{"scheme": "uniform", "event": "training_step", "step": 1, "loss_before_update": 0.9158579111099243, "preclip_grad_norm": 15.112709999084473, "nonzero_gradient_tensors": {"A": 0, "B": 48, "head": 1}}
+{"scheme": "uniform", "event": "training_step", "step": 2, "loss_before_update": 0.6620442271232605, "preclip_grad_norm": 12.141584396362305, "nonzero_gradient_tensors": {"A": 48, "B": 48, "head": 1}}
+{"scheme": "uniform", "event": "training_step", "step": 3, "loss_before_update": 0.7592002153396606, "preclip_grad_norm": 13.429062843322754, "nonzero_gradient_tensors": {"A": 48, "B": 48, "head": 1}}
+{"event": "scheme_passed", "scheme": "uniform", "reload_max_abs_logit_diff": {"inference": 0.0, "trainable": 0.0}}
+{"event": "initialization_verified", "scheme": "shallow", "classifier_sha256": "aa73903f371584ba8b9049b98666516d958001c0646338c518cf3fe6868fbabd"}
+{"scheme": "shallow", "event": "training_step", "step": 1, "loss_before_update": 0.9158579111099243, "preclip_grad_norm": 15.057561874389648, "nonzero_gradient_tensors": {"A": 0, "B": 48, "head": 1}}
+{"scheme": "shallow", "event": "training_step", "step": 2, "loss_before_update": 0.6601845026016235, "preclip_grad_norm": 12.489710807800293, "nonzero_gradient_tensors": {"A": 48, "B": 48, "head": 1}}
+{"scheme": "shallow", "event": "training_step", "step": 3, "loss_before_update": 0.7284755706787109, "preclip_grad_norm": 13.214619636535645, "nonzero_gradient_tensors": {"A": 48, "B": 48, "head": 1}}
+{"event": "scheme_passed", "scheme": "shallow", "reload_max_abs_logit_diff": {"inference": 0.0, "trainable": 0.0}}
+{"event": "initialization_verified", "scheme": "middle", "classifier_sha256": "aa73903f371584ba8b9049b98666516d958001c0646338c518cf3fe6868fbabd"}
+{"scheme": "middle", "event": "training_step", "step": 1, "loss_before_update": 0.9158579111099243, "preclip_grad_norm": 14.542959213256836, "nonzero_gradient_tensors": {"A": 0, "B": 48, "head": 1}}
+{"scheme": "middle", "event": "training_step", "step": 2, "loss_before_update": 0.6634355783462524, "preclip_grad_norm": 11.859567642211914, "nonzero_gradient_tensors": {"A": 48, "B": 48, "head": 1}}
+{"scheme": "middle", "event": "training_step", "step": 3, "loss_before_update": 0.7900407314300537, "preclip_grad_norm": 13.225630760192871, "nonzero_gradient_tensors": {"A": 48, "B": 48, "head": 1}}
+{"event": "scheme_passed", "scheme": "middle", "reload_max_abs_logit_diff": {"inference": 0.0, "trainable": 0.0}}
+{"event": "initialization_verified", "scheme": "deep", "classifier_sha256": "aa73903f371584ba8b9049b98666516d958001c0646338c518cf3fe6868fbabd"}
+{"scheme": "deep", "event": "training_step", "step": 1, "loss_before_update": 0.9158579111099243, "preclip_grad_norm": 14.463269233703613, "nonzero_gradient_tensors": {"A": 0, "B": 48, "head": 1}}
+{"scheme": "deep", "event": "training_step", "step": 2, "loss_before_update": 0.6820244789123535, "preclip_grad_norm": 11.999401092529297, "nonzero_gradient_tensors": {"A": 48, "B": 48, "head": 1}}
+{"scheme": "deep", "event": "training_step", "step": 3, "loss_before_update": 0.8171499967575073, "preclip_grad_norm": 13.362374305725098, "nonzero_gradient_tensors": {"A": 48, "B": 48, "head": 1}}
+{"event": "scheme_passed", "scheme": "deep", "reload_max_abs_logit_diff": {"inference": 0.0, "trainable": 0.0}}

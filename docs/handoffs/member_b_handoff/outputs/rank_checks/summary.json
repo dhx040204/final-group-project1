@@ -1,0 +1,108 @@
+{
+  "scope": "random-gpt2-small-plus-synthetic-token-ids",
+  "purpose": "Implementation smoke test, not a task-performance estimate",
+  "seed": 42,
+  "steps_per_scheme": 3,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "packages": {
+    "torch": "2.7.1+cu118",
+    "peft": "0.17.1",
+    "transformers": "4.53.2",
+    "safetensors": "0.8.0"
+  },
+  "python": "3.12.4",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "cuda": "11.8",
+  "precision": "float32",
+  "attention": "deterministic; CUDA math SDPA enabled",
+  "baseline_audit_file_supplied": false,
+  "started_utc": "2026-11-26T11:51:33.846272+00:00",
+  "batch": {
+    "input_ids": [
+      [
+        32,
+        719,
+        513,
+        257,
+        50256,
+        50256,
+        50256,
+        50256
+      ],
+      [
+        40,
+        716,
+        257,
+        1813,
+        13,
+        50256,
+        50256,
+        50256
+      ]
+    ],
+    "attention_mask": [
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "labels": [
+      0,
+      1
+    ]
+  },
+  "schemes": [
+    {
+      "scheme": "uniform",
+      "audit": "uniform/parameter-audit.json",
+      "short_check": "uniform/short-check.json",
+      "status": "pass"
+    },
+    {
+      "scheme": "shallow",
+      "audit": "shallow/parameter-audit.json",
+      "short_check": "shallow/short-check.json",
+      "status": "pass"
+    },
+    {
+      "scheme": "middle",
+      "audit": "middle/parameter-audit.json",
+      "short_check": "middle/short-check.json",
+      "status": "pass"
+    },
+    {
+      "scheme": "deep",
+      "audit": "deep/parameter-audit.json",
+      "short_check": "deep/short-check.json",
+      "status": "pass"
+    }
+  ],
+  "status": "pass",
+  "ended_utc": "2026-11-26T11:52:03.071712+00:00",
+  "verified_input_sha256_relative_to_outputs": {
+    "rank_allocation.py": "11fa8352cc70078b87041bdc1a3081a0fe970028b5f910ffc026d9db82d87b04",
+    "check_rank_allocation.py": "fe428b961e31724f6ac3f66e1fee3382ed49dfdf6182a86e37c08af274b558a1",
+    "rank_configs/shallow.json": "3dd4d906fa60175dd8fe22e1fd5163bc446bad29b67848c00320399bc288631d",
+    "rank_configs/middle.json": "aac48756887e122eb5f83fa22249866da26de01501e63677001fa371b3921d4b",
+    "rank_configs/deep.json": "2068f751ee3d5b21746844ca8f259cfd712780bb542f340f6cb25c300e8e1142"
+  },
+  "workstation_import_note": "The test bootstrap disabled an incompatible optional torchvision integration before importing the text-only PEFT stack. No repository, PEFT or transformer code was patched.",
+  "network_mode": "HF_HUB_OFFLINE=1"
+}

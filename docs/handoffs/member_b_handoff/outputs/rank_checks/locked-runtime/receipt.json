@@ -1,0 +1,74 @@
+{
+  "release_sha256": "59a8a90a59af0c358e7f34e3023b3561071df243898d3c599f761ec49c484ae7",
+  "input_artifact_sha256": {
+    "preflight.json": "045a15144311e78cd6e401a2ca0336aee521893a1e66a439eeed7d5c44bd0b7d",
+    "summary.json": "0df4ededb5bab269aed18ab978217e1f647ea140e30284176e0f0075afa1451e",
+    "uniform/training.jsonl": "d8c68fbeb1157550bf8e1b08731979f54112308f12efb2f5d7c6e67cdd04e71a",
+    "uniform/rank-allocation-audit.json": "34c1dce6e34e2f27c838a6668c1243cd89bf8ac94b6c8f5249a15f60033f1fd4",
+    "shallow/training.jsonl": "9a3997a5af8083ad57632ad8fe476a8cb935db5a39ad0d243052e91ffb04dfbe",
+    "shallow/rank-allocation-audit.json": "616b2fb62c3be69277068d2eb2fb4cc6b3a0ffc36b7a27a4d14f7f5eec8116ef",
+    "middle/training.jsonl": "c1d45c75b4f846bf7244a90df62e8e065b32b6c0c5e2d790751e9720fa3994e6",
+    "middle/rank-allocation-audit.json": "4e2cef4492aac1198005ab20d006d3ed0116b1eb2d8f542525fb0fd3226f5fac",
+    "deep/training.jsonl": "95243fc47709f5e7601ccad431aa70e8a01e048bc9022947549a4a47fc437e39",
+    "deep/rank-allocation-audit.json": "2aec3bf9dc55040b4fa16d79231873618f9c2846f16d18ba69c6b37eea40c136",
+    "validation-replay.json": "b26cc43f273eb59229befc91b6d1fc474e3e24d2007d5591e2bf028a0d89072b",
+    "a-b-uniform-equivalence.json": "d30077c14c08cd107dce3617267b3e8739370a969d5e011ccb1444d28f2079db"
+  },
+  "A_archived_seed42_training_log_sha256": "1b8862f9281799808126a2ad8cc82edfe3a21fc0dd45632f8cc4c50891a2fcd5",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "locked_python": "3.14.3",
+  "locked_package_count": 56,
+  "uniform_first_three_steps_versus_A_original_machine": [
+    {
+      "step": 1,
+      "A_archive_loss": 2.0613203048706055,
+      "B_locked_loss": 1.6175236701965332,
+      "loss_B_minus_A": -0.44379663467407227,
+      "A_lr": 0.0,
+      "B_lr": 0.0
+    },
+    {
+      "step": 2,
+      "A_archive_loss": 4.527364253997803,
+      "B_locked_loss": 6.37593936920166,
+      "loss_B_minus_A": 1.8485751152038574,
+      "A_lr": 1.467351430667645e-07,
+      "B_lr": 1.467351430667645e-07
+    },
+    {
+      "step": 3,
+      "A_archive_loss": 7.402358055114746,
+      "B_locked_loss": 7.453136444091797,
+      "loss_B_minus_A": 0.05077838897705078,
+      "A_lr": 2.93470286133529e-07,
+      "B_lr": 2.93470286133529e-07
+    }
+  ],
+  "validation_prediction_mismatches": {
+    "42": 0,
+    "43": 0,
+    "44": 0
+  },
+  "same_locked_runtime_A_vs_B": {
+    "status": "pass",
+    "matching_comparisons": {
+      "initial_score_head_sha256": true,
+      "initial_bare_validation_logits": true,
+      "initial_wrapped_validation_logits": true,
+      "initial_all_trainables_sha256": true,
+      "step_trace": true
+    },
+    "archived_A_script_sha256": "7b34dfc549e238a4c238f2882c11e2b823e24c62b77708ae83e79520ba725c8a",
+    "delivered_B_script_sha256": "82312a067c26a12eff08a11e6f551a78d6c017c7db35c66d16c2534551118366",
+    "local_A_minus_archived_loss": [
+      -0.44379663467407227,
+      1.8485751152038574,
+      0.05077838897705078
+    ],
+    "local_B_minus_local_A_loss": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

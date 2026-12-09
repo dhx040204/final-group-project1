@@ -1,0 +1,138 @@
+{
+  "scope": "Uniform seed-42 engineering diagnostic on A archive assets; first three training steps only.",
+  "input_provenance": {
+    "release_zip": "LoRA_Baseline_Handoff.zip",
+    "verified_release_zip_sha256": "59a8a90a59af0c358e7f34e3023b3561071df243898d3c599f761ec49c484ae7",
+    "baseline_rows": "LoRA_Baseline_Handoff/outputs/baseline-full-seed42/training.jsonl",
+    "baseline_training_jsonl_sha256": "1b8862f9281799808126a2ad8cc82edfe3a21fc0dd45632f8cc4c50891a2fcd5",
+    "diagnostic_steps": "summary.json / runs[scheme=uniform].steps",
+    "diagnostic_summary_sha256": "dd153c25d9d7f0dc305629292358f3618439b9e0f3535efd255859cfd404b50e",
+    "diagnostic_norms": "uniform/training.jsonl",
+    "diagnostic_training_jsonl_sha256": "f4da357b49a9ea3a01c8e9580347a40780d948a7b9971e82b8f28bb8ebe6e170",
+    "diagnostic_entry_sha256": "82312a067c26a12eff08a11e6f551a78d6c017c7db35c66d16c2534551118366",
+    "short_probe_source_sha256": "0f3f5d7f497ca4665b071a304a26b8dfa47937d9dc14988771d7f7ca309ee2b4",
+    "all_17_fixed_input_checks_passed": true,
+    "split_inputs": [
+      "train",
+      "validation"
+    ],
+    "reserved_final_split_read_for_this_comparison": false
+  },
+  "compared_steps": [
+    {
+      "step": 1,
+      "lr_A": 0.0,
+      "lr_B": 0.0,
+      "loss_A": 2.0613203048706055,
+      "loss_B": 1.6214238405227661,
+      "loss_B_minus_A": -0.43989646434783936,
+      "preclip_gradient_norm_A": 56.50415802001953,
+      "preclip_gradient_norm_B": 49.06066131591797,
+      "gradient_norm_B_minus_A": -7.4434967041015625
+    },
+    {
+      "step": 2,
+      "lr_A": 1.467351430667645e-07,
+      "lr_B": 1.467351430667645e-07,
+      "loss_A": 4.527364253997803,
+      "loss_B": 6.37593936920166,
+      "loss_B_minus_A": 1.8485751152038574,
+      "preclip_gradient_norm_A": 129.9109344482422,
+      "preclip_gradient_norm_B": 170.22988891601562,
+      "gradient_norm_B_minus_A": 40.31895446777344
+    },
+    {
+      "step": 3,
+      "lr_A": 2.93470286133529e-07,
+      "lr_B": 2.93470286133529e-07,
+      "loss_A": 7.402358055114746,
+      "loss_B": 7.425793647766113,
+      "loss_B_minus_A": 0.023435592651367188,
+      "preclip_gradient_norm_A": 201.65908813476562,
+      "preclip_gradient_norm_B": null,
+      "gradient_norm_B_minus_A": null
+    }
+  ],
+  "learning_rate_exact_steps": [
+    1,
+    2,
+    3
+  ],
+  "training_loss_exact_steps": [],
+  "gradient_norm_exact_steps_among_recorded": [],
+  "gradient_norm_recorded_on_B_steps": [
+    1,
+    2
+  ],
+  "step_3_norm_reason": "Third AdamW post-step hook ends the probe before production writes row three. Loss and LR for this step come from the probe summary; gradient norm was not recorded there.",
+  "verified_common_method": {
+    "seed": 42,
+    "base_seed_calls": [
+      "Python random",
+      "NumPy",
+      "PyTorch CPU",
+      "all CUDA devices"
+    ],
+    "train_order": "Both source snapshots call a separate torch.Generator.manual_seed(seed) for a shuffled training DataLoader, num_workers=0.",
+    "configuration": {
+      "seed": 42,
+      "train_batch_size": 8,
+      "train_rows": 60543,
+      "eval_batch_size": 8,
+      "learning_rate": 0.0002,
+      "warmup_steps": 1363,
+      "total_optimizer_steps": 22704,
+      "lora_dropout": 0.05,
+      "precision": "bfloat16",
+      "scheduler": "linear",
+      "max_grad_norm": 1.0,
+      "padding": "dynamic_right",
+      "pad_token": "eos",
+      "num_workers": 0
+    },
+    "rank_and_alpha": 4,
+    "effective_adapter_scale": 1.0,
+    "adapted_modules": 48,
+    "identical_trainable_tensor_inventory": 97,
+    "assets_model_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e"
+  },
+  "verified_runtime_differences": {
+    "hardware": {
+      "A": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "B": "NVIDIA GeForce RTX 3060 Laptop GPU"
+    },
+    "dependency_versions": {
+      "torch": {
+        "A": "2.12.0.dev20260408+cu128",
+        "B": "2.7.1+cu118"
+      },
+      "transformers": {
+        "A": "5.24.0",
+        "B": "4.53.2"
+      },
+      "peft": {
+        "A": "0.22.0",
+        "B": "0.17.1"
+      },
+      "datasets": {
+        "A": "5.2.0",
+        "B": "3.6.0"
+      },
+      "numpy": {
+        "A": "2.5.5",
+        "B": "1.26.4"
+      }
+    }
+  },
+  "limits": {
+    "original_training_log_fields": [
+      "epoch",
+      "gradient_norm",
+      "loss",
+      "lr",
+      "step"
+    ],
+    "initial_trainable_weights_and_batch_identity": "The original three rows contain neither classifier/initial-weight digests nor per-batch examples or token digests. B batch digests match across B schemes; equality to A batches or initial classifier weights is unverified.",
+    "interpretation": "The schedule and adapter structure agree. The observed uniform trajectories differ. Package versions and GPU models differ, but the available records cannot isolate the cause. No full-task accuracy or held-out metrics were used."
+  }
+}

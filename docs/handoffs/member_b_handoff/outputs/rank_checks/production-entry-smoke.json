@@ -1,0 +1,153 @@
+{
+  "status": "PASS",
+  "created_utc": "2026-11-26T11:48:51.380635+00:00",
+  "scope": "Production training entry integration test on a synthetic on-disk fixture. Random weights, artificial labels; no SST-2 performance claim.",
+  "command": "python outputs/run_rank_allocation.py --scheme shallow --seed 42",
+  "runtime": {
+    "python": "3.12.4",
+    "packages": {
+      "torch": "2.7.1+cu118",
+      "transformers": "4.53.2",
+      "peft": "0.17.1",
+      "datasets": "3.6.0",
+      "safetensors": "0.8.0"
+    },
+    "cuda": "11.8",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "training_precision": "BF16 CUDA autocast",
+    "workstation_import_detail": "Text-only launcher disabled the incompatible optional torchvision import."
+  },
+  "fixture": {
+    "purpose": "Synthetic entry-point test only; random base and artificial labels",
+    "fixed_model_path": "model-gpt2",
+    "fixture_seed": 271828,
+    "model": {
+      "n_layer": 12,
+      "n_head": 12,
+      "n_embd": 768,
+      "n_inner": 3072,
+      "vocab_size": 17,
+      "n_positions": 128
+    },
+    "dataset": {
+      "train": 8,
+      "validation": 4,
+      "final_eval": "absent; opening this path would fail"
+    },
+    "optimizer_steps": 8,
+    "epochs": 2,
+    "batch_size": 2,
+    "warmup_steps": 1,
+    "seed": 42,
+    "wordlevel_vocabulary_size": 17
+  },
+  "snapshotted_handoff_file_sha256": {
+    "run_rank_allocation.py": "82312a067c26a12eff08a11e6f551a78d6c017c7db35c66d16c2534551118366",
+    "rank_allocation.py": "11fa8352cc70078b87041bdc1a3081a0fe970028b5f910ffc026d9db82d87b04",
+    "rank_run_io.py": "950811fba4e985ef55b580f3dbff5466dcef6ee16f5a900d0c6c168123765a72",
+    "rank_configs/shallow.json": "3dd4d906fa60175dd8fe22e1fd5163bc446bad29b67848c00320399bc288631d"
+  },
+  "invalid_output_parent_traversal_rejected_without_creating_path": true,
+  "independent_uniform_control": {
+    "scope": "Full eight-step entry; baseline audit was generated locally from the scalar r=alpha=4 PEFT configuration on the same random fixture, independently of the new allocator.",
+    "compared_to": "synthetic fixture only",
+    "status": "PASS",
+    "total_trainable": 591360,
+    "matched_trainable_tensors": 97,
+    "matched_adapted_modules": 48,
+    "same_module_order": true
+  },
+  "additional_custom_scheme": {
+    "scope": "Full eight-step entry with independently supplied test config",
+    "name": "alternating",
+    "block_ranks": [
+      1,
+      7,
+      1,
+      7,
+      1,
+      7,
+      1,
+      7,
+      1,
+      7,
+      1,
+      7
+    ],
+    "verified_modules": 48,
+    "trainable_parameters": 591360,
+    "source_config_snapshotted": true
+  },
+  "auto_output": "rank-shallow-seed42",
+  "manifest_matches_fixture": true,
+  "retained_training_settings": true,
+  "allocation_audit": {
+    "rank_schedule": [
+      8,
+      8,
+      8,
+      8,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "adapted_modules": 48,
+    "total_trainable": 591360,
+    "initial_output_equality": "PASS"
+  },
+  "validation_checkpoint_selection": {
+    "best_epoch": 2,
+    "best_adapter": "epoch-2/adapter",
+    "verified_selection_rule": "highest accuracy, then lowest loss, then earliest",
+    "selected_adapter_file_exists": true,
+    "selected_adapter_reload_max_logit_diff": {
+      "uninterrupted": 0.0,
+      "resumed": 0.0
+    }
+  },
+  "interruption_and_resume": {
+    "injected_interruption": "before optimizer step 6, after step 5",
+    "last_committed_epoch": 1,
+    "restored_step": 4,
+    "archived_partial_steps": [
+      5
+    ],
+    "wrong_scheme_resume_rejected": true,
+    "eight_unique_final_steps": true,
+    "step_losses_gradient_norms_and_learning_rates_exact": true,
+    "both_epoch_histories_exact": true,
+    "matching_state_fields_excluding_wall_clock": [
+      "checkpoint",
+      "completed_epoch",
+      "cuda_rng",
+      "history",
+      "loader_rng",
+      "numpy_rng",
+      "optimizer",
+      "python_rng",
+      "scheduler",
+      "step",
+      "torch_rng"
+    ],
+    "per_epoch_checks": [
+      {
+        "epoch": 1,
+        "compared_adapter_and_head_tensors": 97,
+        "tensor_sha256": "71117f7061722ee3353183012949a930a2c708d2c1d8c7f340f7c262132d5f76",
+        "matching_validation_predictions": 4
+      },
+      {
+        "epoch": 2,
+        "compared_adapter_and_head_tensors": 97,
+        "tensor_sha256": "f52291ce1a64bb3b137be678698178bfdb5ccdf424e29f86c36ec8e5b5e1c016",
+        "matching_validation_predictions": 4
+      }
+    ]
+  },
+  "final_evaluation": "Deferred. Fixture manifest deliberately advertises final_eval, but the split directory does not exist; opening the full DatasetDict or final split would fail."
+}

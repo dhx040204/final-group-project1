@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "scope": "Every row of the fixed training and internal-validation splits. No other split was opened.",
+  "source": {
+    "zip": "LoRA_Baseline_Handoff.zip",
+    "positions_archive_member": "LoRA_Baseline_Handoff/outputs/sst2-split-indices.json",
+    "positions_file_sha256": "21417fb8de8fe131f1c4d254d25f9c3428b44253e110517dfeb53bab0b9bb280",
+    "staged_inputs": "fixed_verification/exact-runtime/release-inputs",
+    "preflight_file": "preflight.json"
+  },
+  "splits": {
+    "train": {
+      "rows": 60543,
+      "unique_indices": 60543,
+      "ordered_idx_element_mismatches": 0,
+      "labels_0_and_1": [
+        26773,
+        33770
+      ],
+      "all_sentence_and_label_values_equal_archive_in_order": true,
+      "position_digest_encoding": "SHA256 over consecutive signed little-endian int64 idx",
+      "ordered_idx_sha256": "fceafec8ba482276054bd5e2b259eb178fefad79eeecacc54906fb84c4935ed4",
+      "arrow_sha256_shared_by_archive_staged_asset_and_preflight": "76fa1276dda03d7efe1d78e9d2e367cb6fb9e6c0023d975d2c37380294ae369b",
+      "archive_member": "LoRA_Baseline_Handoff/outputs/sst2-fixed/train/data-00000-of-00001.arrow",
+      "expected_order_key": "train_original_positions"
+    },
+    "validation": {
+      "rows": 6735,
+      "unique_indices": 6735,
+      "ordered_idx_element_mismatches": 0,
+      "labels_0_and_1": [
+        2978,
+        3757
+      ],
+      "all_sentence_and_label_values_equal_archive_in_order": true,
+      "position_digest_encoding": "SHA256 over consecutive signed little-endian int64 idx",
+      "ordered_idx_sha256": "49373f543a134911a5e93988162b2d586068292a42476458efecb83d3b845712",
+      "arrow_sha256_shared_by_archive_staged_asset_and_preflight": "5a12a1c1946a54a2d3d98ee934064ffaf97028fa2f8e9e72604540e51cc8d4f3",
+      "archive_member": "LoRA_Baseline_Handoff/outputs/sst2-fixed/validation/data-00000-of-00001.arrow",
+      "expected_order_key": "validation_original_positions"
+    }
+  },
+  "partition": {
+    "original_training_position_range_inclusive": [
+      0,
+      67348
+    ],
+    "original_training_positions": 67349,
+    "removed_positions_from_A_manifest": 71,
+    "retained_expected_positions": 67278,
+    "distinct_positions_in_union": 67278,
+    "overlapping_indices": 0,
+    "distinct_exact_sentence_strings_in_both_partitions": 0,
+    "unexpected_positions_outside_retained_set": 0,
+    "missing_retained_positions": 0,
+    "removed_positions_leaking_into_fixed_splits": 0,
+    "union_equals_all_original_positions_except_exactly_A_recorded_71_exclusions": true
+  },
+  "checked_utc": "2026-11-26T14:56:31.131367+00:00"
+}
