@@ -1,0 +1,23 @@
+C 成员交付索引
+
+已完成：9次新方案训练；12次内部验证结果汇总与复核；论文图表；用户授权冻结；12个最佳checkpoint的872条统一最终评估。
+
+结果目录（相对于项目根目录）：
+outputs/rank-{shallow,middle,deep}-seed{42,43,44}/：九次完整运行，各含config、代码快照、参数审计、training.jsonl、history、逐轮预测、adapter及latest-state。
+outputs/member-c-results/：内部验证per-seed.csv、summary-display.csv、differences.csv及复核报告。
+outputs/member-c-results/figures/：内部验证论文图、图注、源数据与路径哈希。
+outputs/member-c-results/freeze/：冻结清单、12个checkpoint列表及原候选清单。
+outputs/member-c-results/final-evaluation/：最终评估12份预测与指标、per-seed.csv、summary.csv、differences.csv、论文图、评估使用记录及完成审计。
+outputs/member-c-results/efficiency.csv和efficiency-notes.txt：统一口径计时与设备限制。
+outputs/member-c-results/run-interruption-record.json：中断恢复证据记录。
+
+复现命令（项目根目录PowerShell）：
+训练：.\.venv\Scripts\python.exe outputs/run_member_c.py
+内部验证汇总：.\.venv\Scripts\python.exe outputs/summarize_member_c.py
+内部验证绘图：& C:/ProgramData/anaconda3/python.exe outputs/plot_member_c.py
+最终评估：.\.venv\Scripts\python.exe outputs/evaluate_member_c_final.py
+最终绘图：& C:/ProgramData/anaconda3/python.exe outputs/plot_member_c_final.py
+
+最终评估脚本先校验冻结清单全部资产哈希，使用已选checkpoint，不再选模型。为保护首次评估记录，final-evaluation目录已存在时拒绝覆盖；复跑应保留原目录、在脚本副本中明确设置新的输出目录，并记录复跑原因。绘图环境：Anaconda Python 3.13.5 / Matplotlib 3.10.0；训练环境保持A锁定版本。
+
+结论：内部验证浅层偏重均值最高，但最终872条评估深层偏重均值最高；不应只挑选有利集合报告。三种子不足以据此声称统计显著；A与C训练GPU不同也需披露。最终评估后如变更设置或再次调参，必须记录评估集使用过程。
