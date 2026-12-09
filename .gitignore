@@ -1,0 +1,12 @@
+.venv/
+.venv-figures/
+__pycache__/
+*.pyc
+work/*
+!work/member-c-acceptance/
+!work/member-c-acceptance/**
+!work/member-c-partial-evidence/
+!work/member-c-partial-evidence/**
+outputs/model-gpt2/
+*.whl
+*.zip
