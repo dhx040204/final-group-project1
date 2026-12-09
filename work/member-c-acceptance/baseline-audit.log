@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "runs": [
+    {
+      "seed": 42,
+      "best_epoch": 3,
+      "internal_validation_accuracy": 0.9190794357832219,
+      "internal_validation_macro_f1": 0.9180245748838638,
+      "internal_validation_loss": 0.2609559917182239,
+      "elapsed_seconds": 2578.8784535000013,
+      "best_adapter": "baseline-full-seed42/epoch-3/adapter"
+    },
+    {
+      "seed": 43,
+      "best_epoch": 3,
+      "internal_validation_accuracy": 0.9204157386785449,
+      "internal_validation_macro_f1": 0.9193253396150314,
+      "internal_validation_loss": 0.25346726203246045,
+      "elapsed_seconds": 1314.0920153000043,
+      "best_adapter": "baseline-full-seed43/epoch-3/adapter"
+    },
+    {
+      "seed": 44,
+      "best_epoch": 3,
+      "internal_validation_accuracy": 0.9193763919821827,
+      "internal_validation_macro_f1": 0.9182916797825571,
+      "internal_validation_loss": 0.25458188473572646,
+      "elapsed_seconds": 1012.0454804000037,
+      "best_adapter": "baseline-full-seed44/epoch-3/adapter"
+    }
+  ],
+  "accuracy_mean": 0.9196238554813165,
+  "accuracy_sample_std": 0.0007016801226803988,
+  "macro_f1_mean": 0.9185471980938175,
+  "macro_f1_sample_std": 0.0006869966717563943,
+  "std_definition": "Sample standard deviation across 3 training seeds (ddof=1)",
+  "evaluation_split": "Internal validation, 6735 examples",
+  "final_evaluation": "pending"
+}

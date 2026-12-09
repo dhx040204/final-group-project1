@@ -1,0 +1,395 @@
+{
+  "handoff": {
+    "count": 141,
+    "issues": []
+  },
+  "project": {
+    "count": 141,
+    "issues": [
+      {
+        "path": "outputs/baseline-full-proposed-config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed42/completion-audit.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed42/config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed42/data-model-manifest.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed42/epoch-1/adapter/adapter_config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed42/epoch-1/adapter/tokenizer_config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed42/epoch-1-validation-predictions.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed42/epoch-2/adapter/adapter_config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed42/epoch-2/adapter/tokenizer_config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed42/epoch-2-validation-predictions.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed42/epoch-3/adapter/adapter_config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed42/epoch-3/adapter/tokenizer_config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed42/epoch-3-validation-predictions.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed42/epoch-metrics.csv",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed42/execution.log",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed42/history.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed42/parameter-audit.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed42/progress.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed42/results.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed42/run_baseline_full.py",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed42/training.jsonl",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed43/completion-audit.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed43/config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed43/data-model-manifest.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed43/epoch-1/adapter/adapter_config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed43/epoch-1/adapter/tokenizer_config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed43/epoch-1-validation-predictions.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed43/epoch-2/adapter/adapter_config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed43/epoch-2/adapter/tokenizer_config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed43/epoch-2-validation-predictions.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed43/epoch-3/adapter/adapter_config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed43/epoch-3/adapter/tokenizer_config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed43/epoch-3-validation-predictions.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed43/epoch-metrics.csv",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed43/history.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed43/parameter-audit.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed43/progress.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed43/results.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed43/run_baseline_full.py",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed43/training.jsonl",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed44/completion-audit.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed44/config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed44/data-model-manifest.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed44/epoch-1/adapter/adapter_config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed44/epoch-1/adapter/tokenizer_config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed44/epoch-1-validation-predictions.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed44/epoch-2/adapter/adapter_config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed44/epoch-2/adapter/tokenizer_config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed44/epoch-2-validation-predictions.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed44/epoch-3/adapter/adapter_config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed44/epoch-3/adapter/tokenizer_config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed44/epoch-3-validation-predictions.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed44/epoch-metrics.csv",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed44/history.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed44/parameter-audit.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed44/progress.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed44/results.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed44/run_baseline_full.py",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-full-seed44/training.jsonl",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-log.md",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-repeat-progress.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-smoke/adapter/adapter_config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-smoke/adapter/tokenizer_config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-smoke/config.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-smoke/data-model-manifest.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-smoke/execution.log",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-smoke/parameter-audit.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-smoke/results.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-smoke/train-original-ids.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-smoke/training.jsonl",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-smoke/validation-original-ids.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-three-seed-summary.csv",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/baseline-three-seed-summary.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/data-model-manifest.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/dependency-verification.txt",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/inspect_token_lengths.py",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/prepare_model_data.py",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/requirements-lock.txt",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/requirements-original.txt",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/run_baseline_full.py",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/run_baseline_pilot.py",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/run_baseline_repeats.py",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/sst2-fixed/final_eval/dataset_info.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/sst2-fixed/final_eval/state.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/sst2-fixed/train/dataset_info.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/sst2-fixed/train/state.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/sst2-fixed/validation/dataset_info.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/sst2-fixed/validation/state.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/sst2-split-indices.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/token-length-statistics.json",
+        "issue": "mismatch"
+      },
+      {
+        "path": "outputs/verify_baseline_dependencies.py",
+        "issue": "mismatch"
+      },
+      {
+        "path": "README.md",
+        "issue": "mismatch"
+      },
+      {
+        "path": "setup_environment.ps1",
+        "issue": "mismatch"
+      },
+      {
+        "path": "TEAM_TASKS.md",
+        "issue": "mismatch"
+      },
+      {
+        "path": "verify_handoff.py",
+        "issue": "mismatch"
+      },
+      {
+        "path": "work/README.txt",
+        "issue": "missing"
+      }
+    ]
+  }
+}

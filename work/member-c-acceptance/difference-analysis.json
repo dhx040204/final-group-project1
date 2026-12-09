@@ -1,0 +1,386 @@
+[
+  {
+    "path": "outputs/baseline-full-proposed-config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed42/completion-audit.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed42/config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed42/data-model-manifest.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed42/epoch-1/adapter/adapter_config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed42/epoch-1/adapter/tokenizer_config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed42/epoch-1-validation-predictions.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed42/epoch-2/adapter/adapter_config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed42/epoch-2/adapter/tokenizer_config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed42/epoch-2-validation-predictions.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed42/epoch-3/adapter/adapter_config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed42/epoch-3/adapter/tokenizer_config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed42/epoch-3-validation-predictions.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed42/epoch-metrics.csv",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed42/execution.log",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed42/history.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed42/parameter-audit.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed42/progress.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed42/results.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed42/run_baseline_full.py",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed42/training.jsonl",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed43/completion-audit.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed43/config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed43/data-model-manifest.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed43/epoch-1/adapter/adapter_config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed43/epoch-1/adapter/tokenizer_config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed43/epoch-1-validation-predictions.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed43/epoch-2/adapter/adapter_config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed43/epoch-2/adapter/tokenizer_config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed43/epoch-2-validation-predictions.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed43/epoch-3/adapter/adapter_config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed43/epoch-3/adapter/tokenizer_config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed43/epoch-3-validation-predictions.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed43/epoch-metrics.csv",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed43/history.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed43/parameter-audit.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed43/progress.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed43/results.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed43/run_baseline_full.py",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed43/training.jsonl",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed44/completion-audit.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed44/config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed44/data-model-manifest.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed44/epoch-1/adapter/adapter_config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed44/epoch-1/adapter/tokenizer_config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed44/epoch-1-validation-predictions.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed44/epoch-2/adapter/adapter_config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed44/epoch-2/adapter/tokenizer_config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed44/epoch-2-validation-predictions.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed44/epoch-3/adapter/adapter_config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed44/epoch-3/adapter/tokenizer_config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed44/epoch-3-validation-predictions.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed44/epoch-metrics.csv",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed44/history.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed44/parameter-audit.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed44/progress.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed44/results.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed44/run_baseline_full.py",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-full-seed44/training.jsonl",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-log.md",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-repeat-progress.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-smoke/adapter/adapter_config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-smoke/adapter/tokenizer_config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-smoke/config.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-smoke/data-model-manifest.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-smoke/execution.log",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-smoke/parameter-audit.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-smoke/results.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-smoke/train-original-ids.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-smoke/training.jsonl",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-smoke/validation-original-ids.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-three-seed-summary.csv",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/baseline-three-seed-summary.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/data-model-manifest.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/dependency-verification.txt",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/inspect_token_lengths.py",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/prepare_model_data.py",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/requirements-lock.txt",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/requirements-original.txt",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/run_baseline_full.py",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/run_baseline_pilot.py",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/run_baseline_repeats.py",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/sst2-fixed/final_eval/dataset_info.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/sst2-fixed/final_eval/state.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/sst2-fixed/train/dataset_info.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/sst2-fixed/train/state.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/sst2-fixed/validation/dataset_info.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/sst2-fixed/validation/state.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/sst2-split-indices.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/token-length-statistics.json",
+    "kind": "newline_only"
+  },
+  {
+    "path": "outputs/verify_baseline_dependencies.py",
+    "kind": "newline_only"
+  },
+  {
+    "path": "README.md",
+    "kind": "content_difference"
+  },
+  {
+    "path": "setup_environment.ps1",
+    "kind": "newline_only"
+  },
+  {
+    "path": "TEAM_TASKS.md",
+    "kind": "newline_only"
+  },
+  {
+    "path": "verify_handoff.py",
+    "kind": "newline_only"
+  },
+  {
+    "path": "work/README.txt",
+    "kind": "missing"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "seed": 42,
+  "steps": 22704,
+  "training_config_matches_seed42_except_seed": true,
+  "data_manifest_matches_seed42": true,
+  "all_losses_and_gradient_norms_finite": true,
+  "all_epoch_prediction_metrics_verified": true,
+  "best_checkpoint_selection_verified": true,
+  "best_validation_confusion_matrix_labels_0_1": [
+    [
+      2713,
+      265
+    ],
+    [
+      280,
+      3477
+    ]
+  ],
+  "script_sha256": "7b34dfc549e238a4c238f2882c11e2b823e24c62b77708ae83e79520ba725c8a"
+}

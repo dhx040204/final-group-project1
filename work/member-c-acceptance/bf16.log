@@ -1,0 +1,137 @@
+
+Map:   0%|          | 0/60543 [00:00<?, ? examples/s]
+Map:   8%|��         | 5000/60543 [00:00<00:01, 40706.54 examples/s]
+Map:  33%|��������      | 20000/60543 [00:00<00:00, 95851.62 examples/s]
+Map:  58%|������������    | 35000/60543 [00:00<00:00, 117736.35 examples/s]
+Map:  79%|����������������  | 48000/60543 [00:00<00:00, 105254.00 examples/s]
+Map: 100%|��������������������| 60543/60543 [00:00<00:00, 107850.92 examples/s]
+
+Map:   0%|          | 0/6735 [00:00<?, ? examples/s]
+Map: 100%|��������������������| 6735/6735 [00:00<00:00, 111240.95 examples/s]
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights:  33%|��������      | 49/148 [00:00<00:00, 487.01it/s]
+Loading weights:  66%|��������������   | 98/148 [00:00<00:00, 352.82it/s]
+Loading weights: 100%|��������������������| 148/148 [00:00<00:00, 553.02it/s]
+[transformers] GPT2ForSequenceClassification LOAD REPORT from: C:\Users\lenovo\Desktop\advance work\LoRA_Baseline_Handoff\outputs\model-gpt2
+Key          | Status  | 
+-------------+---------+-
+score.weight | MISSING | 
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights:  23%|������       | 34/148 [00:00<00:00, 334.52it/s]
+Loading weights:  53%|������������    | 79/148 [00:00<00:00, 382.23it/s]
+Loading weights:  80%|����������������  | 118/148 [00:00<00:00, 256.66it/s]
+Loading weights: 100%|��������������������| 148/148 [00:00<00:00, 338.02it/s]
+[transformers] GPT2ForSequenceClassification LOAD REPORT from: C:\Users\lenovo\Desktop\advance work\LoRA_Baseline_Handoff\outputs\model-gpt2
+Key          | Status  | 
+-------------+---------+-
+score.weight | MISSING | 
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Map:   0%|          | 0/60543 [00:00<?, ? examples/s]
+Map:  18%|����        | 11000/60543 [00:00<00:00, 99218.39 examples/s]
+Map:  40%|��������      | 24000/60543 [00:00<00:00, 110207.93 examples/s]
+Map:  61%|������������    | 37000/60543 [00:00<00:00, 112830.34 examples/s]
+Map:  83%|������������������ | 50000/60543 [00:00<00:00, 88429.31 examples/s] 
+Map:  99%|��������������������| 60000/60543 [00:00<00:00, 90455.82 examples/s]
+Map: 100%|��������������������| 60543/60543 [00:00<00:00, 93062.88 examples/s]
+
+Map:   0%|          | 0/6735 [00:00<?, ? examples/s]
+Map: 100%|��������������������| 6735/6735 [00:00<00:00, 85813.87 examples/s]
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights:  41%|��������      | 61/148 [00:00<00:00, 553.98it/s]
+Loading weights:  79%|����������������  | 117/148 [00:00<00:00, 317.83it/s]
+Loading weights: 100%|��������������������| 148/148 [00:00<00:00, 412.64it/s]
+[transformers] GPT2ForSequenceClassification LOAD REPORT from: C:\Users\lenovo\Desktop\advance work\LoRA_Baseline_Handoff\outputs\model-gpt2
+Key          | Status  | 
+-------------+---------+-
+score.weight | MISSING | 
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights:  37%|��������      | 55/148 [00:00<00:00, 519.32it/s]
+Loading weights:  72%|����������������  | 107/148 [00:00<00:00, 341.90it/s]
+Loading weights: 100%|��������������������| 148/148 [00:00<00:00, 497.38it/s]
+[transformers] GPT2ForSequenceClassification LOAD REPORT from: C:\Users\lenovo\Desktop\advance work\LoRA_Baseline_Handoff\outputs\model-gpt2
+Key          | Status  | 
+-------------+---------+-
+score.weight | MISSING | 
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Map:   0%|          | 0/60543 [00:00<?, ? examples/s]
+Map:  25%|������       | 15000/60543 [00:00<00:00, 136069.73 examples/s]
+Map:  53%|������������    | 32000/60543 [00:00<00:00, 152143.73 examples/s]
+Map:  91%|������������������ | 55000/60543 [00:00<00:00, 126568.37 examples/s]
+Map: 100%|��������������������| 60543/60543 [00:00<00:00, 130753.78 examples/s]
+
+Map:   0%|          | 0/6735 [00:00<?, ? examples/s]
+Map: 100%|��������������������| 6735/6735 [00:00<00:00, 119414.26 examples/s]
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights:  47%|����������     | 69/148 [00:00<00:00, 684.31it/s]
+Loading weights:  93%|��������������������| 138/148 [00:00<00:00, 445.46it/s]
+Loading weights: 100%|��������������������| 148/148 [00:00<00:00, 503.47it/s]
+[transformers] GPT2ForSequenceClassification LOAD REPORT from: C:\Users\lenovo\Desktop\advance work\LoRA_Baseline_Handoff\outputs\model-gpt2
+Key          | Status  | 
+-------------+---------+-
+score.weight | MISSING | 
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights:  34%|��������      | 51/148 [00:00<00:00, 494.51it/s]
+Loading weights:  78%|����������������  | 115/148 [00:00<00:00, 553.26it/s]
+Loading weights: 100%|��������������������| 148/148 [00:00<00:00, 467.27it/s]
+[transformers] GPT2ForSequenceClassification LOAD REPORT from: C:\Users\lenovo\Desktop\advance work\LoRA_Baseline_Handoff\outputs\model-gpt2
+Key          | Status  | 
+-------------+---------+-
+score.weight | MISSING | 
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Map:   0%|          | 0/60543 [00:00<?, ? examples/s]
+Map:  25%|������       | 15000/60543 [00:00<00:00, 141664.36 examples/s]
+Map:  55%|������������    | 33000/60543 [00:00<00:00, 157735.53 examples/s]
+Map:  92%|��������������������| 56000/60543 [00:00<00:00, 136633.35 examples/s]
+Map: 100%|��������������������| 60543/60543 [00:00<00:00, 135334.45 examples/s]
+
+Map:   0%|          | 0/6735 [00:00<?, ? examples/s]
+Map: 100%|��������������������| 6735/6735 [00:00<00:00, 114708.76 examples/s]
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights:  20%|����        | 30/148 [00:00<00:00, 295.61it/s]
+Loading weights:  53%|������������    | 79/148 [00:00<00:00, 407.76it/s]
+Loading weights:  99%|��������������������| 146/148 [00:00<00:00, 526.83it/s]
+Loading weights: 100%|��������������������| 148/148 [00:00<00:00, 489.53it/s]
+[transformers] GPT2ForSequenceClassification LOAD REPORT from: C:\Users\lenovo\Desktop\advance work\LoRA_Baseline_Handoff\outputs\model-gpt2
+Key          | Status  | 
+-------------+---------+-
+score.weight | MISSING | 
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights:  37%|��������      | 55/148 [00:00<00:00, 512.92it/s]
+Loading weights:  73%|����������������  | 108/148 [00:00<00:00, 351.42it/s]
+Loading weights: 100%|��������������������| 148/148 [00:00<00:00, 503.51it/s]
+[transformers] GPT2ForSequenceClassification LOAD REPORT from: C:\Users\lenovo\Desktop\advance work\LoRA_Baseline_Handoff\outputs\model-gpt2
+Key          | Status  | 
+-------------+---------+-
+score.weight | MISSING | 
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.

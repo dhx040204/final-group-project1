@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "checks": {
+    "python_syntax": "PASS",
+    "core_versions": {
+      "torch": "2.12.0.dev20260408+cu128",
+      "numpy": "2.5.5",
+      "transformers": "5.24.0",
+      "datasets": "5.2.0",
+      "peft": "0.22.0",
+      "accelerate": "1.16.0",
+      "scikit-learn": "1.9.1"
+    },
+    "fixed_splits_and_indices": "PASS",
+    "three_seed_logs_metrics_and_configs": "PASS",
+    "best_model_probe": {
+      "42": "8/8 archived predictions match",
+      "43": "8/8 archived predictions match",
+      "44": "8/8 archived predictions match"
+    },
+    "final_evaluation": "Held out; inference uses internal validation only"
+  }
+}
