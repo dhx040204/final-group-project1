@@ -1,0 +1,56 @@
+{
+  "train": {
+    "count": 60543,
+    "minimum": 2,
+    "median": 9.0,
+    "mean": 12.377946253076326,
+    "p90": 26.0,
+    "p95": 32.0,
+    "p99": 43.0,
+    "maximum": 65,
+    "truncation": {
+      "64": {
+        "examples_over_limit": 2,
+        "percentage": 0.0033034372264341048,
+        "discarded_tokens": 2
+      },
+      "96": {
+        "examples_over_limit": 0,
+        "percentage": 0.0,
+        "discarded_tokens": 0
+      },
+      "128": {
+        "examples_over_limit": 0,
+        "percentage": 0.0,
+        "discarded_tokens": 0
+      }
+    }
+  },
+  "validation": {
+    "count": 6735,
+    "minimum": 2,
+    "median": 9.0,
+    "mean": 12.28685968819599,
+    "p90": 26.0,
+    "p95": 32.0,
+    "p99": 42.0,
+    "maximum": 63,
+    "truncation": {
+      "64": {
+        "examples_over_limit": 0,
+        "percentage": 0.0,
+        "discarded_tokens": 0
+      },
+      "96": {
+        "examples_over_limit": 0,
+        "percentage": 0.0,
+        "discarded_tokens": 0
+      },
+      "128": {
+        "examples_over_limit": 0,
+        "percentage": 0.0,
+        "discarded_tokens": 0
+      }
+    }
+  }
+}

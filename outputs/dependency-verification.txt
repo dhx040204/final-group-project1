@@ -1,0 +1,8 @@
+torch 2.12.0.dev20260408+cu128
+numpy 2.5.5
+transformers 5.24.0
+datasets 5.2.0
+peft 0.22.0
+accelerate 1.16.0
+sklearn 1.9.1
+PASS: imports, Dataset, metrics, Accelerator, GPT-2 LoRA CUDA forward/backward
