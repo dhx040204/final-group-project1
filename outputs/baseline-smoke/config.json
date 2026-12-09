@@ -1,0 +1,17 @@
+{
+  "output": "baseline-smoke",
+  "seed": 42,
+  "steps": 20,
+  "train_samples": 256,
+  "validation_samples": 128,
+  "model": "GPT-2 Small",
+  "rank": 4,
+  "alpha": 4,
+  "lora_dropout": 0.05,
+  "batch_size": 8,
+  "max_length": 128,
+  "learning_rate": 0.0002,
+  "weight_decay": 0.01,
+  "precision": "bfloat16",
+  "purpose": "Engineering pilot, not a final experimental result"
+}

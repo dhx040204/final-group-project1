@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "train_samples": 256,
+  "validation_samples": 128,
+  "steps": 20,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "training_seconds": 3.261628500004008,
+  "peak_training_allocated_MiB": 1175.31201171875,
+  "before": {
+    "loss": 5.455520391464233,
+    "accuracy": 0.3671875,
+    "macro_f1": 0.26857142857142857
+  },
+  "after": {
+    "loss": 1.1990829035639763,
+    "accuracy": 0.3828125,
+    "macro_f1": 0.29577268612020335
+  },
+  "mean_training_loss": 3.7043653249740602,
+  "reload_max_logit_difference": 0.0,
+  "lora_update_check": "PASS",
+  "frozen_parameter_gradient_check": "PASS",
+  "checkpoint_reload_check": "PASS"
+}

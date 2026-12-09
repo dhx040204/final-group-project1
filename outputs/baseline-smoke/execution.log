@@ -1,0 +1,77 @@
+
+Map:   0%|          | 0/256 [00:00<?, ? examples/s]
+Map: 100%|��������������������| 256/256 [00:00<00:00, 4260.44 examples/s]
+
+Map:   0%|          | 0/128 [00:00<?, ? examples/s]
+Map: 100%|��������������������| 128/128 [00:00<00:00, 3673.37 examples/s]
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights:  31%|������       | 46/148 [00:00<00:00, 443.15it/s]
+Loading weights:  61%|��������������   | 91/148 [00:00<00:00, 307.59it/s]
+Loading weights:  84%|������������������ | 125/148 [00:00<00:00, 221.45it/s]
+Loading weights: 100%|��������������������| 148/148 [00:00<00:00, 292.95it/s]
+[transformers] GPT2ForSequenceClassification LOAD REPORT from: C:\Users\YY\Documents\Codex\2026-11-24\lora\outputs\model-gpt2
+Key          | Status  | 
+-------------+---------+-
+score.weight | MISSING | 
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{'step': 1, 'loss': 5.474479675292969, 'gradient_norm': 144.41188049316406}
+{'step': 2, 'loss': 4.380934715270996, 'gradient_norm': 121.43384552001953}
+{'step': 3, 'loss': 6.58252477645874, 'gradient_norm': 200.81617736816406}
+{'step': 4, 'loss': 3.8672842979431152, 'gradient_norm': 119.6349105834961}
+{'step': 5, 'loss': 3.6876816749572754, 'gradient_norm': 116.31568908691406}
+{'step': 6, 'loss': 4.427609443664551, 'gradient_norm': 128.87615966796875}
+{'step': 7, 'loss': 7.1719818115234375, 'gradient_norm': 226.24301147460938}
+{'step': 8, 'loss': 3.8106672763824463, 'gradient_norm': 142.2101287841797}
+{'step': 9, 'loss': 3.94929575920105, 'gradient_norm': 143.2331085205078}
+{'step': 10, 'loss': 4.003047943115234, 'gradient_norm': 147.5384521484375}
+{'step': 11, 'loss': 4.801004409790039, 'gradient_norm': 166.745849609375}
+{'step': 12, 'loss': 3.7032337188720703, 'gradient_norm': 128.58053588867188}
+{'step': 13, 'loss': 2.4595680236816406, 'gradient_norm': 89.02635192871094}
+{'step': 14, 'loss': 1.3537120819091797, 'gradient_norm': 68.13475799560547}
+{'step': 15, 'loss': 2.5293617248535156, 'gradient_norm': 99.53770446777344}
+{'step': 16, 'loss': 3.522991180419922, 'gradient_norm': 170.022705078125}
+{'step': 17, 'loss': 3.0359115600585938, 'gradient_norm': 157.77566528320312}
+{'step': 18, 'loss': 1.8228569030761719, 'gradient_norm': 85.61820220947266}
+{'step': 19, 'loss': 2.416417121887207, 'gradient_norm': 136.86306762695312}
+{'step': 20, 'loss': 1.0867424011230469, 'gradient_norm': 60.136314392089844}
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights:  20%|����        | 30/148 [00:00<00:00, 282.22it/s]
+Loading weights:  40%|��������      | 59/148 [00:00<00:00, 236.04it/s]
+Loading weights:  64%|��������������   | 94/148 [00:00<00:00, 267.25it/s]
+Loading weights:  82%|������������������ | 122/148 [00:00<00:00, 225.08it/s]
+Loading weights: 100%|��������������������| 148/148 [00:00<00:00, 286.01it/s]
+[transformers] GPT2ForSequenceClassification LOAD REPORT from: C:\Users\YY\Documents\Codex\2026-11-24\lora\outputs\model-gpt2
+Key          | Status  | 
+-------------+---------+-
+score.weight | MISSING | 
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{
+  "status": "PASS",
+  "train_samples": 256,
+  "validation_samples": 128,
+  "steps": 20,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "training_seconds": 3.261628500004008,
+  "peak_training_allocated_MiB": 1175.31201171875,
+  "before": {
+    "loss": 5.455520391464233,
+    "accuracy": 0.3671875,
+    "macro_f1": 0.26857142857142857
+  },
+  "after": {
+    "loss": 1.1990829035639763,
+    "accuracy": 0.3828125,
+    "macro_f1": 0.29577268612020335
+  },
+  "mean_training_loss": 3.7043653249740602,
+  "reload_max_logit_difference": 0.0,
+  "lora_update_check": "PASS",
+  "frozen_parameter_gradient_check": "PASS",
+  "checkpoint_reload_check": "PASS"
+}
