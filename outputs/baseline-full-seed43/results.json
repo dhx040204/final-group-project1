@@ -1,0 +1,57 @@
+{
+  "status": "complete",
+  "seed": 43,
+  "total_steps": 22704,
+  "best_epoch": 3,
+  "best_adapter": "epoch-3/adapter",
+  "best_internal_validation": {
+    "loss": 0.25346726203246045,
+    "accuracy": 0.9204157386785449,
+    "macro_f1": 0.9193253396150314,
+    "count": 6735
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "step": 7568,
+      "train_loss": 0.37258532461616206,
+      "validation": {
+        "loss": 0.26040394856181737,
+        "accuracy": 0.9088344469190794,
+        "macro_f1": 0.907565886707105,
+        "count": 6735
+      },
+      "checkpoint": "epoch-1"
+    },
+    {
+      "epoch": 2,
+      "step": 15136,
+      "train_loss": 0.2803090764799098,
+      "validation": {
+        "loss": 0.24448279330123882,
+        "accuracy": 0.9175946547884187,
+        "macro_f1": 0.9166579878199159,
+        "count": 6735
+      },
+      "checkpoint": "epoch-2"
+    },
+    {
+      "epoch": 3,
+      "step": 22704,
+      "train_loss": 0.24930899601957085,
+      "validation": {
+        "loss": 0.25346726203246045,
+        "accuracy": 0.9204157386785449,
+        "macro_f1": 0.9193253396150314,
+        "count": 6735
+      },
+      "checkpoint": "epoch-3"
+    }
+  ],
+  "elapsed_training_validation_checkpoint_seconds": 1314.0920153000043,
+  "peak_allocated_MiB": 1226.095703125,
+  "checkpoint_load_check": "PASS",
+  "reload_max_logit_difference": 0.0,
+  "final_evaluation": "pending",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU"
+}
