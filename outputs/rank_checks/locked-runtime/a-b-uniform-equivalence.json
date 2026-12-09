@@ -1,0 +1,455 @@
+{
+  "generated_utc": "2026-11-26T16:40:45.007337+00:00",
+  "scope": "Original archived A seed-42 program versus delivered B uniform CLI, same runtime, three actual scheduled optimizer steps.",
+  "scope_limit": "Does not establish equivalence after step three or on A's original runtime.",
+  "entry_A_archive_path": "LoRA_Baseline_Handoff/outputs/baseline-full-seed42/run_baseline_full.py",
+  "entry_B": "outputs/run_rank_allocation.py --scheme uniform --seed 42",
+  "capture": "Side-effect-free forward and optimizer post-step observers on both entry points; abort after third update; isolated DatasetDict exposes train and internal validation only.",
+  "seed": 42,
+  "software": {
+    "torch": "2.12.0.dev20260408+cu128",
+    "transformers": "5.24.0",
+    "peft": "0.22.0",
+    "datasets": "5.2.0",
+    "numpy": "2.5.5"
+  },
+  "python": "3.14.3",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "cuda": "12.8",
+  "archive_sha256": "59a8a90a59af0c358e7f34e3023b3561071df243898d3c599f761ec49c484ae7",
+  "weights_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+  "seed42_runs": {
+    "A_original": {
+      "script_sha256": "7b34dfc549e238a4c238f2882c11e2b823e24c62b77708ae83e79520ba725c8a",
+      "step_trace": [
+        {
+          "batch_sha256": "77c7338cee8a3f6b96cc409ce212a0f278172e7651fddd6f0f96319d5124ab46",
+          "input_ids_sha256": "c1b36d78ae97c378682a281b734dc620cff9e850a1d91d28b0d736c68dc62172",
+          "logit_dtype": "torch.bfloat16",
+          "logits": [
+            [
+              2.796875,
+              -4.875
+            ],
+            [
+              3.359375,
+              -5.40625
+            ],
+            [
+              2.796875,
+              -4.96875
+            ],
+            [
+              2.65625,
+              -4.34375
+            ],
+            [
+              2.796875,
+              -4.375
+            ],
+            [
+              1.59375,
+              -2.59375
+            ],
+            [
+              3.53125,
+              -5.59375
+            ],
+            [
+              4.5,
+              -6.75
+            ]
+          ],
+          "loss": 1.6175236701965332,
+          "step": 1,
+          "lr": 0.0,
+          "updated_trainables_sha256": "2ad29802d9834a0b4ffb299b242fb4793a45f25ac3ae7f7375dd8ddd47cb6d9d",
+          "clipped_gradients_sha256": "ddbede62887eb3a4228903a36c5a70843ea484b9e7a7b33fe5b0709dbdddff6b"
+        },
+        {
+          "batch_sha256": "e6e7e4e0a426834b0c1a895edbf462b185525ea651ee12adf7bfb99bc4fc8747",
+          "input_ids_sha256": "e4f707d7bb0ff968745b1c27b095f84b28a48da50619542637a3b86aad4a52de",
+          "logit_dtype": "torch.bfloat16",
+          "logits": [
+            [
+              3.8125,
+              -5.5625
+            ],
+            [
+              3.8125,
+              -5.46875
+            ],
+            [
+              1.8984375,
+              -3.0
+            ],
+            [
+              3.546875,
+              -6.0625
+            ],
+            [
+              3.8125,
+              -6.0
+            ],
+            [
+              4.21875,
+              -6.53125
+            ],
+            [
+              4.65625,
+              -7.3125
+            ],
+            [
+              4.375,
+              -7.0625
+            ]
+          ],
+          "loss": 6.37593936920166,
+          "step": 2,
+          "lr": 1.467351430667645e-07,
+          "updated_trainables_sha256": "af5d535c7e6051f2407ae22fe9ce444bb1f19ca23c0b5519ba99b833d8679af7",
+          "clipped_gradients_sha256": "a48bc30589a647913d11ce4bd288af2cbc47a06a064465dbdf4c00f49e3bd19b"
+        },
+        {
+          "batch_sha256": "178687d0c6666a868fb9ddd1273678b19c8b97954c8698f2cc736703ccbb9b17",
+          "input_ids_sha256": "949537dfa083892d0af88e15b3a47236373868cd636c21ddeceee1c18ce5a2a1",
+          "logit_dtype": "torch.bfloat16",
+          "logits": [
+            [
+              4.125,
+              -7.09375
+            ],
+            [
+              4.65625,
+              -7.71875
+            ],
+            [
+              3.5,
+              -5.71875
+            ],
+            [
+              3.390625,
+              -6.03125
+            ],
+            [
+              2.953125,
+              -5.0
+            ],
+            [
+              2.546875,
+              -3.84375
+            ],
+            [
+              4.6875,
+              -7.3125
+            ],
+            [
+              4.40625,
+              -7.1875
+            ]
+          ],
+          "loss": 7.453136444091797,
+          "step": 3,
+          "lr": 2.93470286133529e-07,
+          "updated_trainables_sha256": "1a65a406f99d13d39eacbd3650976a493dd438ed20ef096a8aab702941d3ecf9",
+          "clipped_gradients_sha256": "17d980d6a0b18f81a863c809dec091bdc99df748e11f8ac8f21203c29b0d2967"
+        }
+      ],
+      "initial_score_head_sha256": "85773f78d8897a5bacce920aa0b775c02484547048ff309c735f4a8815b3a23c",
+      "initial_bare_validation_logits": [
+        [
+          2.7675561904907227,
+          -4.703754901885986
+        ],
+        [
+          3.014190912246704,
+          -5.575063228607178
+        ],
+        [
+          3.0704636573791504,
+          -4.982856750488281
+        ],
+        [
+          3.260770082473755,
+          -5.195132255554199
+        ],
+        [
+          2.9073679447174072,
+          -4.9737114906311035
+        ],
+        [
+          3.1339614391326904,
+          -5.222501277923584
+        ],
+        [
+          3.262099266052246,
+          -5.437841415405273
+        ],
+        [
+          3.4389376640319824,
+          -5.371848106384277
+        ]
+      ],
+      "initial_all_trainables_sha256": "2ad29802d9834a0b4ffb299b242fb4793a45f25ac3ae7f7375dd8ddd47cb6d9d",
+      "initial_wrapped_validation_logits": [
+        [
+          2.7675561904907227,
+          -4.703754901885986
+        ],
+        [
+          3.014190912246704,
+          -5.575063228607178
+        ],
+        [
+          3.0704636573791504,
+          -4.982856750488281
+        ],
+        [
+          3.260770082473755,
+          -5.195132255554199
+        ],
+        [
+          2.9073679447174072,
+          -4.9737114906311035
+        ],
+        [
+          3.1339614391326904,
+          -5.222501277923584
+        ],
+        [
+          3.262099266052246,
+          -5.437841415405273
+        ],
+        [
+          3.4389376640319824,
+          -5.371848106384277
+        ]
+      ]
+    },
+    "B_uniform": {
+      "script_sha256": "82312a067c26a12eff08a11e6f551a78d6c017c7db35c66d16c2534551118366",
+      "step_trace": [
+        {
+          "batch_sha256": "77c7338cee8a3f6b96cc409ce212a0f278172e7651fddd6f0f96319d5124ab46",
+          "input_ids_sha256": "c1b36d78ae97c378682a281b734dc620cff9e850a1d91d28b0d736c68dc62172",
+          "logit_dtype": "torch.bfloat16",
+          "logits": [
+            [
+              2.796875,
+              -4.875
+            ],
+            [
+              3.359375,
+              -5.40625
+            ],
+            [
+              2.796875,
+              -4.96875
+            ],
+            [
+              2.65625,
+              -4.34375
+            ],
+            [
+              2.796875,
+              -4.375
+            ],
+            [
+              1.59375,
+              -2.59375
+            ],
+            [
+              3.53125,
+              -5.59375
+            ],
+            [
+              4.5,
+              -6.75
+            ]
+          ],
+          "loss": 1.6175236701965332,
+          "step": 1,
+          "lr": 0.0,
+          "updated_trainables_sha256": "2ad29802d9834a0b4ffb299b242fb4793a45f25ac3ae7f7375dd8ddd47cb6d9d",
+          "clipped_gradients_sha256": "ddbede62887eb3a4228903a36c5a70843ea484b9e7a7b33fe5b0709dbdddff6b"
+        },
+        {
+          "batch_sha256": "e6e7e4e0a426834b0c1a895edbf462b185525ea651ee12adf7bfb99bc4fc8747",
+          "input_ids_sha256": "e4f707d7bb0ff968745b1c27b095f84b28a48da50619542637a3b86aad4a52de",
+          "logit_dtype": "torch.bfloat16",
+          "logits": [
+            [
+              3.8125,
+              -5.5625
+            ],
+            [
+              3.8125,
+              -5.46875
+            ],
+            [
+              1.8984375,
+              -3.0
+            ],
+            [
+              3.546875,
+              -6.0625
+            ],
+            [
+              3.8125,
+              -6.0
+            ],
+            [
+              4.21875,
+              -6.53125
+            ],
+            [
+              4.65625,
+              -7.3125
+            ],
+            [
+              4.375,
+              -7.0625
+            ]
+          ],
+          "loss": 6.37593936920166,
+          "step": 2,
+          "lr": 1.467351430667645e-07,
+          "updated_trainables_sha256": "af5d535c7e6051f2407ae22fe9ce444bb1f19ca23c0b5519ba99b833d8679af7",
+          "clipped_gradients_sha256": "a48bc30589a647913d11ce4bd288af2cbc47a06a064465dbdf4c00f49e3bd19b"
+        },
+        {
+          "batch_sha256": "178687d0c6666a868fb9ddd1273678b19c8b97954c8698f2cc736703ccbb9b17",
+          "input_ids_sha256": "949537dfa083892d0af88e15b3a47236373868cd636c21ddeceee1c18ce5a2a1",
+          "logit_dtype": "torch.bfloat16",
+          "logits": [
+            [
+              4.125,
+              -7.09375
+            ],
+            [
+              4.65625,
+              -7.71875
+            ],
+            [
+              3.5,
+              -5.71875
+            ],
+            [
+              3.390625,
+              -6.03125
+            ],
+            [
+              2.953125,
+              -5.0
+            ],
+            [
+              2.546875,
+              -3.84375
+            ],
+            [
+              4.6875,
+              -7.3125
+            ],
+            [
+              4.40625,
+              -7.1875
+            ]
+          ],
+          "loss": 7.453136444091797,
+          "step": 3,
+          "lr": 2.93470286133529e-07,
+          "updated_trainables_sha256": "1a65a406f99d13d39eacbd3650976a493dd438ed20ef096a8aab702941d3ecf9",
+          "clipped_gradients_sha256": "17d980d6a0b18f81a863c809dec091bdc99df748e11f8ac8f21203c29b0d2967"
+        }
+      ],
+      "initial_score_head_sha256": "85773f78d8897a5bacce920aa0b775c02484547048ff309c735f4a8815b3a23c",
+      "initial_bare_validation_logits": [
+        [
+          2.7675561904907227,
+          -4.703754901885986
+        ],
+        [
+          3.014190912246704,
+          -5.575063228607178
+        ],
+        [
+          3.0704636573791504,
+          -4.982856750488281
+        ],
+        [
+          3.260770082473755,
+          -5.195132255554199
+        ],
+        [
+          2.9073679447174072,
+          -4.9737114906311035
+        ],
+        [
+          3.1339614391326904,
+          -5.222501277923584
+        ],
+        [
+          3.262099266052246,
+          -5.437841415405273
+        ],
+        [
+          3.4389376640319824,
+          -5.371848106384277
+        ]
+      ],
+      "initial_all_trainables_sha256": "2ad29802d9834a0b4ffb299b242fb4793a45f25ac3ae7f7375dd8ddd47cb6d9d",
+      "initial_wrapped_validation_logits": [
+        [
+          2.7675561904907227,
+          -4.703754901885986
+        ],
+        [
+          3.014190912246704,
+          -5.575063228607178
+        ],
+        [
+          3.0704636573791504,
+          -4.982856750488281
+        ],
+        [
+          3.260770082473755,
+          -5.195132255554199
+        ],
+        [
+          2.9073679447174072,
+          -4.9737114906311035
+        ],
+        [
+          3.1339614391326904,
+          -5.222501277923584
+        ],
+        [
+          3.262099266052246,
+          -5.437841415405273
+        ],
+        [
+          3.4389376640319824,
+          -5.371848106384277
+        ]
+      ]
+    }
+  },
+  "archived_actual_losses": [
+    2.0613203048706055,
+    4.527364253997803,
+    7.402358055114746
+  ],
+  "local_A_losses_minus_archived": [
+    -0.44379663467407227,
+    1.8485751152038574,
+    0.05077838897705078
+  ],
+  "exact_match_local_A_and_local_B": {
+    "initial_score_head_sha256": true,
+    "initial_bare_validation_logits": true,
+    "initial_wrapped_validation_logits": true,
+    "initial_all_trainables_sha256": true,
+    "step_trace": true
+  },
+  "status": "pass"
+}

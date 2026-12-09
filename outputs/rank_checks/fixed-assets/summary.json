@@ -1,0 +1,200 @@
+{
+  "started_utc": "2026-11-26T14:52:01.136050+00:00",
+  "precision": "CUDA BF16 in production train",
+  "scope": "three scheduled steps for engineering validation",
+  "runs": [
+    {
+      "scheme": "uniform",
+      "steps": [
+        {
+          "step": 1,
+          "lr": 0.0,
+          "training_loss": 1.6214238405227661,
+          "logit_dtype": "torch.bfloat16",
+          "nonzero_gradients": {
+            "A": 0,
+            "B": 48,
+            "head": 1
+          },
+          "input_ids_sha256": "c1b36d78ae97c378682a281b734dc620cff9e850a1d91d28b0d736c68dc62172"
+        },
+        {
+          "step": 2,
+          "lr": 1.467351430667645e-07,
+          "training_loss": 6.37593936920166,
+          "logit_dtype": "torch.bfloat16",
+          "nonzero_gradients": {
+            "A": 0,
+            "B": 48,
+            "head": 1
+          },
+          "input_ids_sha256": "e4f707d7bb0ff968745b1c27b095f84b28a48da50619542637a3b86aad4a52de"
+        },
+        {
+          "step": 3,
+          "lr": 2.93470286133529e-07,
+          "training_loss": 7.425793647766113,
+          "logit_dtype": "torch.bfloat16",
+          "nonzero_gradients": {
+            "A": 48,
+            "B": 48,
+            "head": 1
+          },
+          "input_ids_sha256": "949537dfa083892d0af88e15b3a47236373868cd636c21ddeceee1c18ce5a2a1"
+        }
+      ],
+      "frozen_tensors": 149,
+      "updated_tensors": 97,
+      "frozen_digest": "4989a1894a1d68f4cdf2a587e9627b927161b48a91b8f797f71beabec392ee94",
+      "reload_logit_max_abs_diff": 0.0,
+      "status": "pass"
+    },
+    {
+      "scheme": "shallow",
+      "steps": [
+        {
+          "step": 1,
+          "lr": 0.0,
+          "training_loss": 1.6214238405227661,
+          "logit_dtype": "torch.bfloat16",
+          "nonzero_gradients": {
+            "A": 0,
+            "B": 48,
+            "head": 1
+          },
+          "input_ids_sha256": "c1b36d78ae97c378682a281b734dc620cff9e850a1d91d28b0d736c68dc62172"
+        },
+        {
+          "step": 2,
+          "lr": 1.467351430667645e-07,
+          "training_loss": 6.37593936920166,
+          "logit_dtype": "torch.bfloat16",
+          "nonzero_gradients": {
+            "A": 0,
+            "B": 48,
+            "head": 1
+          },
+          "input_ids_sha256": "e4f707d7bb0ff968745b1c27b095f84b28a48da50619542637a3b86aad4a52de"
+        },
+        {
+          "step": 3,
+          "lr": 2.93470286133529e-07,
+          "training_loss": 7.425793647766113,
+          "logit_dtype": "torch.bfloat16",
+          "nonzero_gradients": {
+            "A": 48,
+            "B": 48,
+            "head": 1
+          },
+          "input_ids_sha256": "949537dfa083892d0af88e15b3a47236373868cd636c21ddeceee1c18ce5a2a1"
+        }
+      ],
+      "frozen_tensors": 149,
+      "updated_tensors": 97,
+      "frozen_digest": "4989a1894a1d68f4cdf2a587e9627b927161b48a91b8f797f71beabec392ee94",
+      "reload_logit_max_abs_diff": 0.0,
+      "status": "pass"
+    },
+    {
+      "scheme": "middle",
+      "steps": [
+        {
+          "step": 1,
+          "lr": 0.0,
+          "training_loss": 1.6214238405227661,
+          "logit_dtype": "torch.bfloat16",
+          "nonzero_gradients": {
+            "A": 0,
+            "B": 48,
+            "head": 1
+          },
+          "input_ids_sha256": "c1b36d78ae97c378682a281b734dc620cff9e850a1d91d28b0d736c68dc62172"
+        },
+        {
+          "step": 2,
+          "lr": 1.467351430667645e-07,
+          "training_loss": 6.37593936920166,
+          "logit_dtype": "torch.bfloat16",
+          "nonzero_gradients": {
+            "A": 0,
+            "B": 48,
+            "head": 1
+          },
+          "input_ids_sha256": "e4f707d7bb0ff968745b1c27b095f84b28a48da50619542637a3b86aad4a52de"
+        },
+        {
+          "step": 3,
+          "lr": 2.93470286133529e-07,
+          "training_loss": 7.425793647766113,
+          "logit_dtype": "torch.bfloat16",
+          "nonzero_gradients": {
+            "A": 48,
+            "B": 48,
+            "head": 1
+          },
+          "input_ids_sha256": "949537dfa083892d0af88e15b3a47236373868cd636c21ddeceee1c18ce5a2a1"
+        }
+      ],
+      "frozen_tensors": 149,
+      "updated_tensors": 97,
+      "frozen_digest": "4989a1894a1d68f4cdf2a587e9627b927161b48a91b8f797f71beabec392ee94",
+      "reload_logit_max_abs_diff": 0.0,
+      "status": "pass"
+    },
+    {
+      "scheme": "deep",
+      "steps": [
+        {
+          "step": 1,
+          "lr": 0.0,
+          "training_loss": 1.6214238405227661,
+          "logit_dtype": "torch.bfloat16",
+          "nonzero_gradients": {
+            "A": 0,
+            "B": 48,
+            "head": 1
+          },
+          "input_ids_sha256": "c1b36d78ae97c378682a281b734dc620cff9e850a1d91d28b0d736c68dc62172"
+        },
+        {
+          "step": 2,
+          "lr": 1.467351430667645e-07,
+          "training_loss": 6.37593936920166,
+          "logit_dtype": "torch.bfloat16",
+          "nonzero_gradients": {
+            "A": 0,
+            "B": 48,
+            "head": 1
+          },
+          "input_ids_sha256": "e4f707d7bb0ff968745b1c27b095f84b28a48da50619542637a3b86aad4a52de"
+        },
+        {
+          "step": 3,
+          "lr": 2.93470286133529e-07,
+          "training_loss": 7.425793647766113,
+          "logit_dtype": "torch.bfloat16",
+          "nonzero_gradients": {
+            "A": 48,
+            "B": 48,
+            "head": 1
+          },
+          "input_ids_sha256": "949537dfa083892d0af88e15b3a47236373868cd636c21ddeceee1c18ce5a2a1"
+        }
+      ],
+      "frozen_tensors": 149,
+      "updated_tensors": 97,
+      "frozen_digest": "4989a1894a1d68f4cdf2a587e9627b927161b48a91b8f797f71beabec392ee94",
+      "reload_logit_max_abs_diff": 0.0,
+      "status": "pass"
+    }
+  ],
+  "matches_reference_assets_and_software": false,
+  "code_sha256": {
+    "run_rank_allocation.py": "82312a067c26a12eff08a11e6f551a78d6c017c7db35c66d16c2534551118366",
+    "rank_allocation.py": "11fa8352cc70078b87041bdc1a3081a0fe970028b5f910ffc026d9db82d87b04",
+    "rank_run_io.py": "950811fba4e985ef55b580f3dbff5466dcef6ee16f5a900d0c6c168123765a72",
+    "check_rank_allocation.py": "fe428b961e31724f6ac3f66e1fee3382ed49dfdf6182a86e37c08af274b558a1"
+  },
+  "status": "diagnostic_pass",
+  "ended_utc": "2026-11-26T14:52:25.875594+00:00"
+}

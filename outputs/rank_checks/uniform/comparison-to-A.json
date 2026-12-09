@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "reference": "outputs/baseline-full-seed42/parameter-audit.json",
+  "repository_commit_short": "6ade2df",
+  "comparison": "Compared against inventories read online from A's archived audit.",
+  "normalization": "UTF-8, LF delimiter, no trailing LF. Sort full module names or full name=numel lines lexicographically.",
+  "expected_sha256": {
+    "adapted_modules": "a184190aa1fc199f815d77288fec3a7cd2d10631cb926e467a8632f8b9b93fab",
+    "trainable_tensors": "f458eb384a887e67a6f746839e567e6740cdba7735cba401bdd864f4e71ec69a"
+  },
+  "observed_sha256": {
+    "adapted_modules": "a184190aa1fc199f815d77288fec3a7cd2d10631cb926e467a8632f8b9b93fab",
+    "trainable_tensors": "f458eb384a887e67a6f746839e567e6740cdba7735cba401bdd864f4e71ec69a"
+  },
+  "matched_adapted_modules": 48,
+  "matched_trainable_tensors": 97,
+  "total_trainable": 591360
+}

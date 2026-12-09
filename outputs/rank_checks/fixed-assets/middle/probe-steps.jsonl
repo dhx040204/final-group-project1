@@ -1,0 +1,3 @@
+{"step": 1, "lr": 0.0, "training_loss": 1.6214238405227661, "logit_dtype": "torch.bfloat16", "nonzero_gradients": {"A": 0, "B": 48, "head": 1}, "input_ids_sha256": "c1b36d78ae97c378682a281b734dc620cff9e850a1d91d28b0d736c68dc62172"}
+{"step": 2, "lr": 1.467351430667645e-07, "training_loss": 6.37593936920166, "logit_dtype": "torch.bfloat16", "nonzero_gradients": {"A": 0, "B": 48, "head": 1}, "input_ids_sha256": "e4f707d7bb0ff968745b1c27b095f84b28a48da50619542637a3b86aad4a52de"}
+{"step": 3, "lr": 2.93470286133529e-07, "training_loss": 7.425793647766113, "logit_dtype": "torch.bfloat16", "nonzero_gradients": {"A": 48, "B": 48, "head": 1}, "input_ids_sha256": "949537dfa083892d0af88e15b3a47236373868cd636c21ddeceee1c18ce5a2a1"}
