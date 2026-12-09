@@ -1,0 +1,57 @@
+{
+  "status": "complete",
+  "seed": 42,
+  "total_steps": 22704,
+  "best_epoch": 3,
+  "best_adapter": "epoch-3/adapter",
+  "best_internal_validation": {
+    "loss": 0.2500209050673408,
+    "accuracy": 0.9211581291759465,
+    "macro_f1": 0.9200751028554358,
+    "count": 6735
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "step": 7568,
+      "train_loss": 0.46411640338277627,
+      "validation": {
+        "loss": 0.2947716744579292,
+        "accuracy": 0.8962138084632517,
+        "macro_f1": 0.8936284004656814,
+        "count": 6735
+      },
+      "checkpoint": "epoch-1"
+    },
+    {
+      "epoch": 2,
+      "step": 15136,
+      "train_loss": 0.29143193536898687,
+      "validation": {
+        "loss": 0.26644857966160623,
+        "accuracy": 0.9178916109873794,
+        "macro_f1": 0.9170709169680475,
+        "count": 6735
+      },
+      "checkpoint": "epoch-2"
+    },
+    {
+      "epoch": 3,
+      "step": 22704,
+      "train_loss": 0.26275762379279727,
+      "validation": {
+        "loss": 0.2500209050673408,
+        "accuracy": 0.9211581291759465,
+        "macro_f1": 0.9200751028554358,
+        "count": 6735
+      },
+      "checkpoint": "epoch-3"
+    }
+  ],
+  "elapsed_training_validation_checkpoint_seconds": 805.5793846000452,
+  "peak_allocated_MiB": 1226.1064453125,
+  "checkpoint_load_check": "PASS",
+  "reload_max_logit_difference": 0.0,
+  "final_evaluation": "pending",
+  "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU"
+}

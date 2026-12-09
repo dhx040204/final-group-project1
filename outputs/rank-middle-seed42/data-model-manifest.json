@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-25",
+  "model": "openai-community/gpt2",
+  "model_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "dataset": "nyu-mll/glue",
+  "dataset_config": "sst2",
+  "dataset_revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+  "split_seed": 42,
+  "internal_validation_fraction_before_overlap_removal": 0.1,
+  "removed_training_rows": 71,
+  "statistics": {
+    "train": {
+      "count": 60543,
+      "label_0": 26773,
+      "label_1": 33770
+    },
+    "validation": {
+      "count": 6735,
+      "label_0": 2978,
+      "label_1": 3757
+    },
+    "final_eval": {
+      "count": 872,
+      "label_0": 428,
+      "label_1": 444
+    }
+  },
+  "exact_sentence_overlap": {
+    "train__validation": 0,
+    "train__final_eval": 0,
+    "validation__final_eval": 0
+  },
+  "local_model_load": "PASS",
+  "note": "Classification head is newly initialized. Official validation is held out as final evaluation."
+}
